@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Chrysler</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: the Chrysler Pentastar, Chrysler&apos;s emblem from 1962, five triangles around a five-pointed star, in chrome on a dark backing.
+  </desc>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="46.59" x2="0" y2="953.45" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e4e8ec"/>
+      <stop offset="1" stop-color="#a3a9b2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(26.432 26.432) scale(0.947)">
+    <g fill="#1b1f27" stroke="#1b1f27" stroke-width="48" stroke-linejoin="round">
+      <path d="M515.29 46.59L967.32 375.01L976.77 404.08L804.1 935.48L779.37 953.45H220.63L195.9 935.48L23.23 404.08L32.68 375.01L484.71 46.59Z"/>
+    </g>
+    <path d="M779.37 953.45L500 615.46L220.63 953.45ZM195.9 935.48L431.01 565.34L23.23 404.08ZM32.68 375.01L457.36 484.23L484.71 46.59ZM515.29 46.59L542.64 484.23L967.32 375.01ZM976.77 404.08L568.99 565.34L804.1 935.48Z" fill="url(#chrome)"/>
+  </g>
+</svg>

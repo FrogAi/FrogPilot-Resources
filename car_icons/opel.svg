@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Opel</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: the Opel Blitz in a thin ring, introduced in 2023, in chrome on a dark backing.
+  </desc>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="204.28" x2="0" y2="795.97" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e4e8ec"/>
+      <stop offset="1" stop-color="#a3a9b2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(40.404 40.404) scale(0.919)">
+    <g fill="#1b1f27" stroke="#1b1f27" stroke-width="48" stroke-linejoin="round">
+      <path d="M219.74 403.85A296.3 296.3 0 0 1 795.83 516.67L773.68 514.28A274.05 274.05 0 0 0 243.37 403.85Z"/>
+      <path d="M696.27 424L549.73 500.42L21.83 443.2L58.57 424Z"/>
+      <path d="M303.73 576L450.27 499.58L978.17 556.8L941.43 576Z"/>
+      <path d="M780.26 596.15A296.3 296.3 0 0 1 204.17 483.33L226.32 485.72A274.05 274.05 0 0 0 756.63 596.15Z"/>
+      <circle cx="500" cy="500" r="290"/>
+    </g>
+    <path d="M219.74 403.85A296.3 296.3 0 0 1 795.83 516.67L773.68 514.28A274.05 274.05 0 0 0 243.37 403.85ZM696.27 424L549.73 500.42L21.83 443.2L58.57 424ZM303.73 576L450.27 499.58L978.17 556.8L941.43 576ZM780.26 596.15A296.3 296.3 0 0 1 204.17 483.33L226.32 485.72A274.05 274.05 0 0 0 756.63 596.15Z" fill="url(#chrome)"/>
+  </g>
+</svg>

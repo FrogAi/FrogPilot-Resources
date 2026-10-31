@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Audi</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: the flat 2D Audi four rings, the design introduced in 2016, in chrome on a dark backing.
+  </desc>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="334.53" x2="0" y2="665.47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e4e8ec"/>
+      <stop offset="1" stop-color="#a3a9b2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(25 25) scale(.95)">
+    <g fill="#1b1f27">
+      <circle cx="188.93" cy="500" r="189.47"/>
+      <circle cx="396.31" cy="500" r="189.47"/>
+      <circle cx="603.69" cy="500" r="189.47"/>
+      <circle cx="811.07" cy="500" r="189.47"/>
+    </g>
+    <g fill="none" stroke="url(#chrome)" stroke-width="37.06">
+      <circle cx="188.93" cy="500" r="146.94"/>
+      <circle cx="396.31" cy="500" r="146.94"/>
+      <circle cx="603.69" cy="500" r="146.94"/>
+      <circle cx="811.07" cy="500" r="146.94"/>
+    </g>
+  </g>
+</svg>

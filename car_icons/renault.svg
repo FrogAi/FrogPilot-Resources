@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Renault</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: the flat Renault diamond of two interlocking lines, introduced in 2021, in chrome on a dark backing.
+  </desc>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="25" x2="0" y2="975" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e4e8ec"/>
+      <stop offset="1" stop-color="#a3a9b2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(33.241 33.241) scale(0.934)">
+    <g fill="#1b1f27" stroke="#1b1f27" stroke-width="48" stroke-linejoin="round">
+      <path d="M392.3 25H608.81L860.67 500L608.81 975H393.4L139.33 500Z"/>
+    </g>
+    <path d="M717.06 500L462.99 975L393.4 975L139.33 500L392.3 25L464.1 25L211.13 500L427.65 907.62L644.16 500L518.23 262.5L554.68 195.12ZM608.81 25L535.9 25L284.04 500L446.42 804.88L481.77 737.5L355.84 500L572.35 91.28L788.87 500L535.9 975L608.81 975L860.67 500Z" fill="url(#chrome)"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Toyota</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: Toyota&apos;s white emblem on its red platform, the tile of Toyota&apos;s primary logo without the wordmark.
+  </desc>
+  <rect width="1000" height="1000" fill="#eb0a1e"/>
+  <path d="M500 258.17C607.171 258.17 699.249 282.711 773.095 333.039C829.911 371.761 875 429.681 875 499.228C875 633.072 707.312 741.84 500 741.84C292.688 741.84 125 633.072 125 499.228C125 429.681 170.089 371.761 226.905 333.039C300.751 282.711 392.829 258.17 500 258.17ZM586.532 436.568A91.74 216.27 0 0 0 413.468 436.568A216.01 76.93 0 1 1 586.532 436.568ZM446.285 440.593A57.72 144.42 0 0 1 553.715 440.593A216.01 76.93 0 0 1 446.285 440.593ZM557.653 500.39A57.72 144.42 0 0 1 442.347 500.39A277.4 118.17 0 0 0 557.653 500.39ZM591.597 496.342A277.4 118.17 0 0 0 776.89 377.637A320.33 224.14 0 0 1 529.028 713.558A91.74 216.27 0 0 0 591.597 496.342ZM408.403 496.342A91.74 216.27 0 0 0 470.972 713.558A320.33 224.14 0 0 1 223.11 377.637A277.4 118.17 0 0 0 408.403 496.342Z" fill="#fff" fill-rule="evenodd"/>
+</svg>

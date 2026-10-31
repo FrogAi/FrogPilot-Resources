@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Citroën</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: the Citroën oval with two stacked chevrons in Citroën red (2022 design), on a white backing.
+  </desc>
+  <g transform="translate(31.25 31.25) scale(0.938)">
+    <g fill="#ffffff" stroke="#ffffff" stroke-width="48" stroke-linejoin="round">
+      <path d="M115.95 500A384.05 476.6 0 0 1 884.05 500A384.05 476.6 0 0 1 115.95 500Z"/>
+    </g>
+    <path d="M115.95 500A384.05 476.6 0 0 1 884.05 500A384.05 476.6 0 0 1 115.95 500ZM500 233.5L161.414 484.663A338.8 431.63 0 0 1 500 68.37A338.8 431.63 0 0 1 838.586 484.663ZM500 344.4L831.324 590.176A338.8 431.63 0 0 1 812.994 665.229L500 433.05L187.006 665.229A338.8 431.63 0 0 1 168.676 590.176ZM500 542.15L777.354 747.891A338.8 431.63 0 0 1 222.646 747.891Z" fill="#e21117" fill-rule="evenodd"/>
+  </g>
+</svg>

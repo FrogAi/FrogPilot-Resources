@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">MAN</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) car icon: the MAN arch and lettering in white on an anthracite plate under a MAN red stripe, as on MAN's square app icons, with a white edge.
+  </desc>
+  <rect width="1000" height="1000" fill="#ffffff"/>
+  <g transform="translate(24 24) scale(0.952)">
+    <path d="M0 1000V31.25L2 16H998L1000 31.25V1000Z" fill="#303c49"/>
+    <rect width="1000" height="31.25" fill="#e40045"/>
+    <path d="M65.17 756.52A437.32 435.41 0 1 1 934.83 756.52H889.03A391.81 390.1 0 1 0 110.97 756.52ZM144.53 623.91V756.52H213.33V704.08L254.42 745 295.51 704.08V756.52H364.31V623.91H299.78L254.42 669.08 209.06 623.91ZM376.89 756.52L463.58 623.91H536.7L623.39 756.52H552.4L542.75 741.69H457.53L447.88 756.52ZM480.2 706.44H520.08L500.14 675.75ZM635.51 623.91V756.52H704.29V696.69L785.45 756.52H854.22V623.91H785.45V684.27L703.72 623.91Z" fill="#fff" fill-rule="evenodd"/>
+  </g>
+</svg>
