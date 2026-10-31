@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 128 128" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Pedals</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) icon: a red brake pedal and a green accelerator pedal with a gold wrench.
+  </desc>
+  <defs>
+    <linearGradient id="g-brake" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ff7b6b"/>
+      <stop offset="0.55" stop-color="#ff3b30"/>
+      <stop offset="1" stop-color="#e1261c"/>
+    </linearGradient>
+    <clipPath id="p1c">
+      <path d="M2.646 17.594A7 7 0 0 1 9.621 10L66.379 10A7 7 0 0 1 73.354 17.594L70.545 50.594A7 7 0 0 1 63.57 57L12.43 57A7 7 0 0 1 5.455 50.594Z" clip-rule="evenodd"/>
+    </clipPath>
+    <linearGradient id="g-gas" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#5dff96"/>
+      <stop offset="0.55" stop-color="#1ed760"/>
+      <stop offset="1" stop-color="#2f9e4f"/>
+    </linearGradient>
+    <clipPath id="p2c">
+      <path d="M80.739 10.231A7 7 0 0 1 87.735 3L118.265 3A7 7 0 0 1 125.261 10.231L121.724 117.231A7 7 0 0 1 114.728 124L91.272 124A7 7 0 0 1 84.276 117.231Z" clip-rule="evenodd"/>
+    </clipPath>
+    <linearGradient id="g-gold" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="0.55" stop-color="#ffc21a"/>
+      <stop offset="1" stop-color="#e08a00"/>
+    </linearGradient>
+    <clipPath id="p3c">
+      <path d="M79.34 71.32A15.87 15.87 0 0 1 100.3 92.28L113 104.99A5.66 5.66 0 0 1 104.99 113L92.28 100.3A15.87 15.87 0 0 1 71.32 79.34L80.14 88.16A5.67 5.67 0 0 0 88.16 80.14Z" clip-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M2.646 17.594A7 7 0 0 1 9.621 10L66.379 10A7 7 0 0 1 73.354 17.594L70.545 50.594A7 7 0 0 1 63.57 57L12.43 57A7 7 0 0 1 5.455 50.594Z" fill="url(#g-brake)" fill-rule="evenodd"/>
+      <g clip-path="url(#p1c)">
+        <path d="M-64-64H192V192H-64ZM2.646 17.594A7 7 0 0 1 9.621 10L66.379 10A7 7 0 0 1 73.354 17.594L70.545 50.594A7 7 0 0 1 63.57 57L12.43 57A7 7 0 0 1 5.455 50.594Z" transform="translate(2 2)" fill="#ff9a92" opacity="0.75" fill-rule="evenodd"/>
+        <path d="M-64-64H192V192H-64ZM2.646 17.594A7 7 0 0 1 9.621 10L66.379 10A7 7 0 0 1 73.354 17.594L70.545 50.594A7 7 0 0 1 63.57 57L12.43 57A7 7 0 0 1 5.455 50.594Z" transform="translate(-2 -2)" fill="#b42b25" opacity="0.5" fill-rule="evenodd"/>
+      </g>
+      <path d="M2.646 17.594A7 7 0 0 1 9.621 10L66.379 10A7 7 0 0 1 73.354 17.594L70.545 50.594A7 7 0 0 1 63.57 57L12.43 57A7 7 0 0 1 5.455 50.594Z" fill="none" stroke="#03142c" stroke-width="3"/>
+    </g>
+    <path d="M15 22.5H61" fill="none" stroke="#8e1018" stroke-width="6"/>
+    <path d="M16 33.5H60" fill="none" stroke="#8e1018" stroke-width="6"/>
+    <path d="M17 44.5H59" fill="none" stroke="#8e1018" stroke-width="6"/>
+    <g>
+      <path d="M80.739 10.231A7 7 0 0 1 87.735 3L118.265 3A7 7 0 0 1 125.261 10.231L121.724 117.231A7 7 0 0 1 114.728 124L91.272 124A7 7 0 0 1 84.276 117.231Z" fill="url(#g-gas)" fill-rule="evenodd"/>
+      <g clip-path="url(#p2c)">
+        <path d="M-64-64H192V192H-64ZM80.739 10.231A7 7 0 0 1 87.735 3L118.265 3A7 7 0 0 1 125.261 10.231L121.724 117.231A7 7 0 0 1 114.728 124L91.272 124A7 7 0 0 1 84.276 117.231Z" transform="translate(2 2)" fill="#c8ffdc" opacity="0.75" fill-rule="evenodd"/>
+        <path d="M-64-64H192V192H-64ZM80.739 10.231A7 7 0 0 1 87.735 3L118.265 3A7 7 0 0 1 125.261 10.231L121.724 117.231A7 7 0 0 1 114.728 124L91.272 124A7 7 0 0 1 84.276 117.231Z" transform="translate(-2 -2)" fill="#1f6b2c" opacity="0.5" fill-rule="evenodd"/>
+      </g>
+      <path d="M80.739 10.231A7 7 0 0 1 87.735 3L118.265 3A7 7 0 0 1 125.261 10.231L121.724 117.231A7 7 0 0 1 114.728 124L91.272 124A7 7 0 0 1 84.276 117.231Z" fill="none" stroke="#03142c" stroke-width="3"/>
+    </g>
+    <path d="M93.4 18H112.6" fill="none" stroke="#146126" stroke-width="6"/>
+    <path d="M93.75 33.6H112.25" fill="none" stroke="#146126" stroke-width="6"/>
+    <path d="M94.1 49.2H111.9" fill="none" stroke="#146126" stroke-width="6"/>
+    <path d="M94.45 64.8H111.55" fill="none" stroke="#146126" stroke-width="6"/>
+    <path d="M94.8 80.4H111.2" fill="none" stroke="#146126" stroke-width="6"/>
+    <path d="M95.15 96H110.85" fill="none" stroke="#146126" stroke-width="6"/>
+    <path d="M95.5 111.6H110.5" fill="none" stroke="#146126" stroke-width="6"/>
+    <g transform="translate(40.5 94.2) scale(1.32) translate(-93.6 -93.6)">
+      <path d="M79.34 71.32A15.87 15.87 0 0 1 100.3 92.28L113 104.99A5.66 5.66 0 0 1 104.99 113L92.28 100.3A15.87 15.87 0 0 1 71.32 79.34L80.14 88.16A5.67 5.67 0 0 0 88.16 80.14Z" fill="url(#g-gold)" fill-rule="evenodd"/>
+      <g clip-path="url(#p3c)">
+        <path d="M-64-64H192V192H-64ZM79.34 71.32A15.87 15.87 0 0 1 100.3 92.28L113 104.99A5.66 5.66 0 0 1 104.99 113L92.28 100.3A15.87 15.87 0 0 1 71.32 79.34L80.14 88.16A5.67 5.67 0 0 0 88.16 80.14Z" transform="translate(1.3 1.3)" fill="#fff" opacity="0.8" fill-rule="evenodd"/>
+        <path d="M-64-64H192V192H-64ZM79.34 71.32A15.87 15.87 0 0 1 100.3 92.28L113 104.99A5.66 5.66 0 0 1 104.99 113L92.28 100.3A15.87 15.87 0 0 1 71.32 79.34L80.14 88.16A5.67 5.67 0 0 0 88.16 80.14Z" transform="translate(-1.3 -1.3)" fill="#a05a00" opacity="0.45" fill-rule="evenodd"/>
+      </g>
+      <path d="M79.34 71.32A15.87 15.87 0 0 1 100.3 92.28L113 104.99A5.66 5.66 0 0 1 104.99 113L92.28 100.3A15.87 15.87 0 0 1 71.32 79.34L80.14 88.16A5.67 5.67 0 0 0 88.16 80.14Z" fill="none" stroke="#03142c" stroke-width="2.273"/>
+    </g>
+  </g>
+</svg>

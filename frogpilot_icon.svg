@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="224.5 -40.5 916 916" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">FrogPilot Icon</title>
+  <desc id="icon-desc">
+    FrogPilot icon. The head of FrogPilot's mascot, a smiling frog chauffeur in a navy chauffeur's cap with FrogPilot lettering. FrogPilot is driver-assistance software for cars.
+  </desc>
+  <defs>
+    <path id="cap-top" d="M313 274c10-48.75 42.43-92.3 85-131 45.32-41.2 94-73 144-82 54-9.72 101.27-6.84 142 0 86.52 14.53 174.47 49.58 239 90 25.56 16.01 51.87 36.42 54 59 2.88 30.53-25 57-63 75l-9 27c-22-8-45.57-18.64-74-22-81.99-9.69-173.5 5-260 28-83.83 22.29-159.93 51.35-228 25-26.66-10.32-36.08-39.36-30-69Z"/>
+    <path id="cap-base" d="M418 307c28-35 81.77-58.22 141-77 64.37-20.41 128.97-28.44 188-27 63.54 1.55 113.53 16.17 146 37 20.81 13.35 22.76 29.57 15 48l-8 19c-33-25-73.36-33.05-126-35-82.87-3.07-168.8 14.8-242 37-50.91 15.44-88 33-117 38-17-4-9-25 3-40Z"/>
+    <path id="face" d="M502 367c23.93-1.77 43.49 1.55 57.67 8.34 2.36 1.13 4.53 8.66 7.1 11.77 8.4-2.97 16.58-2.6 24.67-4.52 49.93-11.85 98.43-35.99 142.52-53.26 2.86-1.12 6.7-3.6 8.3-6.18 16.8-27.09 46.9-42.96 81.74-46.15 51.55-4.72 90.07 26.5 101 75 5.35 23.74 8.19 38.04 28 45 17.22 6.05 34.8 9.44 51 17 43.8 20.44 68.7 53.86 73 96 5.7 55.86-19.88 98.85-58 134-38.89 35.86-76 47-111 61-91 36.4-163 63-248 63-85 0-220-36-264-76-22-20-30.27-43.48-25-71 3.92-20.47 17.73-41.26 37-61 21.73-22.26 19.35-39.56 14-67-4.73-24.26-3.56-51.43 9.74-73.03 3.75-6.09 6.73-14.23 8.45-20.5 4.85-17.68 32.47-30.3 61.81-32.47Z"/>
+    <path id="cap-peak" d="M419 349c46-36 110.6-59.26 172-73 80.66-18.05 155-24 227-14 4 5 .09 14.38-6 19-23.2 17.6-53.5 34.23-95 50-57 21.66-118.11 34.88-172 44-74.04 12.53-133 22-168.94 22.51C388 382 407 366 419 349Z"/>
+  </defs>
+  <g fill="#6b7c99" stroke="#6b7c99" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#face" stroke-width="22.4"/>
+    <g transform="rotate(.9 356 426) matrix(1.05075 -.00885 .00885 1.05075 -42.69 12.05)">
+      <use href="#cap-top" stroke-width="23.7"/>
+      <use href="#cap-base" stroke-width="19.7"/>
+      <use href="#cap-peak" stroke-width="19.7"/>
+    </g>
+  </g>
+  <g id="art">
+    <defs>
+      <linearGradient id="face-edge" x1="878" y1="463" x2="965" y2="714" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#5c9f3d"/>
+        <stop offset=".63" stop-color="#488436"/>
+        <stop offset="1" stop-color="#2e5b28"/>
+      </linearGradient>
+      <linearGradient id="face-forehead" x1="600" y1="375" x2="622" y2="432" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#35642e" stop-opacity=".36"/>
+        <stop offset=".5" stop-color="#35642e" stop-opacity=".16"/>
+        <stop offset="1" stop-color="#35642e" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="face-left-brow" x1="443" y1="399" x2="569" y2="512" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#4b8b32"/>
+        <stop offset=".3" stop-color="#6db447"/>
+        <stop offset="1" stop-color="#82c75c" stop-opacity=".15"/>
+      </linearGradient>
+      <linearGradient id="face-right-brow" x1="820" y1="300" x2="820" y2="480" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#98ce65"/>
+        <stop offset=".26" stop-color="#7bbe4f"/>
+        <stop offset=".65" stop-color="#6cac42" stop-opacity=".5"/>
+        <stop offset="1" stop-color="#72b348" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="face-jaw" x1="718" y1="623" x2="754" y2="816" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#8ac659"/>
+        <stop offset=".64" stop-color="#78b64a"/>
+        <stop offset="1" stop-color="#5b9d3c"/>
+      </linearGradient>
+      <linearGradient id="face-eye-white" x1="784" y1="327" x2="898" y2="466" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#dde2e4"/>
+        <stop offset=".4" stop-color="#fcfdfe"/>
+        <stop offset="1" stop-color="#f0f3f4"/>
+      </linearGradient>
+      <linearGradient id="face-eye-left-white" x1="447" y1="414" x2="538" y2="525" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#d9dfe2"/>
+        <stop offset=".43" stop-color="#fcfdfe"/>
+        <stop offset="1" stop-color="#edf1f3"/>
+      </linearGradient>
+      <linearGradient id="face-iris" x1="819" y1="374" x2="882" y2="467" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#fff0a8"/>
+        <stop offset=".56" stop-color="#f9c24d"/>
+        <stop offset="1" stop-color="#ffcf62"/>
+      </linearGradient>
+      <linearGradient id="face-iris-left" x1="474" y1="436" x2="525" y2="526" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#fff0ac"/>
+        <stop offset=".55" stop-color="#f7be43"/>
+        <stop offset="1" stop-color="#ffcc5a"/>
+      </linearGradient>
+      <linearGradient id="face-pupil" x1="818" y1="345" x2="889" y2="445" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#001222"/>
+        <stop offset=".57" stop-color="#001329"/>
+        <stop offset="1" stop-color="#000c1d"/>
+      </linearGradient>
+      <linearGradient id="face-pupil-left" x1="476" y1="425" x2="535" y2="510" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#001426"/>
+        <stop offset=".6" stop-color="#001329"/>
+        <stop offset="1" stop-color="#000b1b"/>
+      </linearGradient>
+      <linearGradient id="face-left-cheek-light" x1="396" y1="572" x2="483" y2="592" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#a0cf6a" stop-opacity=".65"/>
+        <stop offset=".55" stop-color="#a0cf6a" stop-opacity=".3"/>
+        <stop offset="1" stop-color="#a0cf6a" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="face-lip-shadow" x1="650" y1="619" x2="650" y2="652" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#729d47" stop-opacity=".1"/>
+        <stop offset=".5" stop-color="#729d47" stop-opacity=".38"/>
+        <stop offset="1" stop-color="#729d47" stop-opacity=".15"/>
+      </linearGradient>
+      <radialGradient id="face-skin" cx="678" cy="533" r="430" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#75c25a"/>
+        <stop offset=".42" stop-color="#66b84c"/>
+        <stop offset=".74" stop-color="#59a641"/>
+        <stop offset="1" stop-color="#43832e"/>
+      </radialGradient>
+      <radialGradient id="face-muzzle" cx="708" cy="651" r="358" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#aacf80"/>
+        <stop offset=".5" stop-color="#a2ca73"/>
+        <stop offset="1" stop-color="#8abb61"/>
+      </radialGradient>
+      <radialGradient id="face-cheek-light">
+        <stop stop-color="#a2d16f" stop-opacity=".45"/>
+        <stop offset=".5" stop-color="#a2d16f" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#a2d16f" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="face-silhouette">
+        <use href="#face"/>
+      </clipPath>
+    </defs>
+    <g id="frog-face">
+      <use href="#face" fill="url(#face-skin)" stroke="none" stroke-linejoin="round" stroke-width="8"/>
+      <g clip-path="url(#face-silhouette)">
+        <path d="M575 407c59-11 113-44 166-72-10 19-13 38-12 57-12 15-24.27 25.51-42 39-29.02 22.08-57.4 17.26-89 35-24.76 13.9-41 45-59 60 30-49 31.36-95.99 3-123-13.86-13.2-32-17-55-16l27-17c27 4 46 19 61 37Z" fill="url(#face-forehead)"/>
+        <path d="M506 380c33.76 2.91 55.31 27.49 65 57 12.11 36.88-9.43 75.89-36 100-27.11 24.6-61.55 32.27-87 17-14.55-8.73-14.84-21.03-17-38-4.81-37.79-15.42-81.14 10-114 15.58-20.14 40.87-24.08 65-22Z" fill="url(#face-left-brow)"/>
+        <path d="M498 392c27.1 1.73 47 16 62 36-16-11-25.07-18.23-41-20-20.16-2.24-32.38 6.4-44 23-16.45 23.5-24 51-23 75-13-22-22.01-59.12-10-86 9.24-20.68 35.95-29.28 56-28Z" opacity=".32" fill="#acd775"/>
+        <path d="M452 400c-12 25-15.99 52.59-13 80 2.93 26.86 10 51 27 64-15-4-23.61-13.77-29-25-6.59-13.73-11-32.97-11-52 0-26.02 10-52 26-67Z" opacity=".8" fill="#386c2d"/>
+        <path d="M772 304c22.45-19.69 46.99-25.54 70-22 41.6 6.4 69.45 35.71 79 72 5.2 19.76 7.26 36.32 23 47 12.66 8.59 31 12 46 18-22-4-39.12-.08-50 14-22.95 29.7-45.65 46.65-74 57-35.28 12.88-82.31 9.68-111-7-14.93-8.68-14-21-9-34-12-19-14.02-40.7-10.2-66 4.38-29 12.71-58.4 36.2-79Z" fill="url(#face-right-brow)"/>
+        <path d="M775 306c21.67-19.15 46.49-23.58 72-20 30.64 4.3 51 21 64 46-18-22-39.29-33.32-61-37-38.17-6.47-64.76 9.02-87 38-11.45 14.92-19 34-26 54 4-32 16.76-62.23 38-81Z" fill="#afd86f"/>
+        <path d="M770 305c-18 19-29.55 48.7-33 74-2.58 18.92-3 36 2 51-8-11-7.09-23.65-6-37 2.99-36.62 16-67 37-88Z" fill="#2e5b26"/>
+        <path d="M925 390c6.41 16.94 25 22 48 27-23 1-37.86-3.99-47-14-11.87-13-10.23-33.92-17-53-4.24-11.95-8-21-11-28 16 22 19.47 48.1 27 68Z" opacity=".74" fill="#4f8934"/>
+        <ellipse cx="981" cy="448" rx="72" ry="36" transform="rotate(17 981 448)" fill="url(#face-cheek-light)"/>
+        <path d="M1068 496c13.52 36.4-1.48 77.83-26 109-34.07 43.31-90 83-158 117-60 30-133 58-201 73l17-20c56-24 115.04-50.7 180-86 67.61-36.74 129.9-84.4 147-115 19-34 15.67-63.27-5-85-18.33-19.27-40.86-18.13-61-12-2.99.91-4.76.22-2-3 9.24-10.78 20.88-18.36 31-21 35.65-9.3 65.65 9.75 78 43Z" opacity=".86" fill="url(#face-edge)"/>
+        <path d="M1023 621c-38.72 40.31-85.6 68.33-142 97-66.61 33.86-132 61-197 77 68-29 130.18-57.22 187-89 60.95-34.09 109.99-68.76 146-110 26.44-30.28 44-64 50-94 10 43-9.18 82.75-44 119Z" opacity=".63" fill="#345f2a"/>
+        <path d="M451 550c13 6 26 10 39 10-11 9-54.39 20.9-73 40-19.37 19.88-16.42 47.39 5 70 14.58 15.39 35 26 62 34-37-6-65.69-22.08-85-44-18.2-20.66-18.68-42.92-10-64 5.32-12.92 11.27-24.65 20-33 14.47-13.84 29-19 42-13Z" fill="url(#face-left-cheek-light)"/>
+        <path d="M438 581c-12 4-21.21 12.81-27 25-13.1 27.58.82 56.26 25 73 27.82 19.26 66.49 29.08 116 35 43.07 5.15 75.99 10.9 103 31 16.26 12.1 25 29 19 41-21-12-43.33-33.11-66-42-28.79-11.29-57.66-7.67-88-11-51.66-5.67-95.32-20.39-121-45-22.56-21.62-34.82-54.56-17-74l11-12c15.18-16.56 31-27 45-21Z" opacity=".48" fill="#5c973b"/>
+        <path d="M415 627c-3.87 21.93 15.27 46.48 47 61 27.84 12.74 72.14 21.69 111 23 51.31 1.73 77 14.2 115 18 42 4.2 71.76-2.71 109-20 46.74-21.7 99.08-53.24 140-83 36.3-26.4 57.46-56.19 63-85 4.44-23.09-.78-41.29-18-53-7.75-5.27-15-6-19-6-3 0-2.96-3.18 1-3 18.26.83 39.22 10.83 52 30 17.2 25.8 15.73 51.02-2 78-27.87 42.41-77.91 72.42-134 104-62.04 34.93-125 67-196 101-23-13-41.41-34.96-71-48-29.09-12.82-60-10.65-89-15-51-7.65-92-21-119-48-22-22-22.13-49.82-3-71 8.96-9.92 20-15 31-15-10 9-15.9 20.1-18 32Z" fill="url(#face-jaw)"/>
+        <path id="chin-rim-shade" d="M702 774c-15.96 2.28-30 5-42 10 30 10 82 8 146-24l40-20-10-12c-46 24-93.96 40.28-134 46Z" opacity=".63" fill="#345f2a"/>
+        <path d="M485 626C527.22 627.53 572.45 613.74 621.5 599.5C665.18 586.81 705.69 583.82 757 577.5C807.13 571.33 853.51 560.35 890.5 542C917.48 528.62 936.5 513 946 495c4.67-9 7.7-11 15-10 14.96 2.04 28.44 3.77 36 17 12.48 21.84 3.93 50.94-10 75-19.1 32.99-51.86 55.72-90 79-39.09 23.86-82.13 49.85-117 64-34.87 14.15-65.74 17.32-95 12-37.4-6.8-64.49-15.47-109-18-43.63-2.48-85.88-10.45-116-23-29.76-12.4-48.82-29.86-52-50-2.82-17.86 8-34 26-41C440.5 616 458.85 625.05 485 626Z" fill="url(#face-muzzle)"/>
+        <path d="M727 613c4.05-.81 5.2.28 2 3-16.8 14.28-37.01 22.78-56 27-26.1 5.8-54.86-2.27-94-5-3.87-.27-5.22-2.51-2-3 42.32-6.44 99.45-11.89 150-22Z" fill="url(#face-lip-shadow)"/>
+        <path d="M522 620c35.98-5.14 74.59-18.81 114-30 42.65-12.11 85.1-15.87 124-21 50.35-6.64 96.84-17.49 131-34 25.16-12.16 42-26 52-40C936.5 513 917.48 528.62 890.5 542C853.51 560.35 807.13 571.33 757 577.5C705.69 583.82 665.18 586.81 621.5 599.5C572.45 613.74 527.22 627.53 485 626C465 625.4 448 620 440 609v-8c19 25 47.98 23.86 82 19Z" opacity=".6" fill="#72a749"/>
+        <path d="M484 623c41.6 1.26 86.51-12.1 136-27 43.91-13.22 84.37-16.42 136-23 50.69-6.46 96.44-16.59 133-34 27.11-12.91 46-28 54-44h6c-11 20-30.14 36.15-57 50-37.41 19.29-84.43 31.11-134 37-51 6.06-91.54 8.85-135 21-48.61 13.59-94.16 27.81-137 26-27.22-1.15-46-10-53-22l5-10c3 16 20.91 25.24 46 26Z" fill="#061124"/>
+        <path d="M429 597c5.28-5.76 12-8 19-7-6 4-8.37 9.26-12 16-3.42 6.35-7 10-9 14-5-9-3.72-16.76 2-23Z" fill="#061124"/>
+        <path d="M443 587c-8 0-16 3-20 9-4 6-3 13 0 17v-5c0-12.04 9-19 20-21Z" fill="#659d3e"/>
+        <path d="M953 489c6.13 3.94 8 12 4 20-3-8-7.02-12.62-13-14-7.15-1.65-12-1-19 1 10-9 20.05-12.11 28-7Z" fill="#061124"/>
+        <path d="M957 488c4.87 4.12 7 11 5 17-2-11-9-18-19-18-6 0-11 1-16 3 9-8 21.88-8.87 30-2Z" fill="#659f41"/>
+        <g id="nose" transform="translate(642.5 524) rotate(-13)">
+          <defs>
+            <radialGradient id="nose-dimple">
+              <stop stop-color="#427b32"/>
+              <stop offset=".55" stop-color="#4b8936"/>
+              <stop offset=".85" stop-color="#5a9c40"/>
+              <stop offset="1" stop-color="#6bb24b"/>
+            </radialGradient>
+          </defs>
+          <g fill="url(#nose-dimple)">
+            <ellipse cx="-49" cy="0" rx="9.5" ry="7.5"/>
+            <ellipse cx="49" cy="0" rx="9.5" ry="7.5"/>
+          </g>
+        </g>
+        <path d="M536 435c10.36 20.27 12.63 45.42 7 67-6.47 24.8-22.02 39.78-42 42-25.2 2.8-46.47-8.55-59-31-11.81-21.16-15-44-9-68 6-24 24.05-44.45 47-47 21.87-2.43 43.11 11.78 56 37Z" fill="url(#face-eye-left-white)" stroke="none" stroke-width="5"/>
+        <g id="face-gaze-left" transform="translate(-8.879 0)">
+          <path d="M542 467c5.09 29.52-4.79 56.22-22 61-18.65 5.18-37.36-8.67-46-29-8.3-19.53-7.55-42.19 1-61 6.5-14.3 15.91-21.05 28-23 18.91-3.05 34.21 24.22 39 52Z" fill="url(#face-iris-left)"/>
+          <path d="M523 522c-9.24 5.72-20 3-28-1 12 3.4 24-1 32-13 4-6 13-20 14.5-31 1.5 20-6.74 37.72-18.5 45Z" fill="#ffe295"/>
+          <path d="M539 463c4.72 27.27-2.08 50.24-16 56-14.79 6.12-32.16-2.91-42-20-8.89-15.44-9-39-1-59 6-15 14.99-24.23 25-25 15.86-1.22 29.73 23.33 34 48Z" fill="url(#face-pupil-left)"/>
+          <path d="M499 419c-9 17-12.5 34.01-13 50-.5 15.99 3 30 10 41-15-11-21.43-34.85-16-62 2.58-12.9 10-27 19-29Z" opacity=".23" fill="#06203a"/>
+          <ellipse cx="510.8" cy="435.9" rx="10.6" ry="14.6" transform="rotate(7 510.8 435.9)" fill="#fffefa"/>
+          <ellipse cx="510" cy="435.5" rx="8.2" ry="12.2" fill="#fff"/>
+          <ellipse cx="529.2" cy="472.9" rx="5.5" ry="6.8" transform="rotate(-9 529.2 472.9)" fill="#fffdf6"/>
+        </g>
+        <path d="M536 435c10.36 20.27 12.63 45.42 7 67-6.47 24.8-22.02 39.78-42 42-25.2 2.8-46.47-8.55-59-31-11.81-21.16-15-44-9-68 6-24 24.05-44.45 47-47 21.87-2.43 43.11 11.78 56 37Z" fill="none" stroke="#071218" stroke-width="5"/>
+        <g id="face-eye-right" transform="translate(838.29 397.24) scale(.9) translate(-838.29 -397.24)">
+          <path d="M891 338c17.05 24.75 22.3 55.26 17 86-4.65 26.97-19 49-42 57-23 8-48.33.84-67-14-20.23-16.08-29.54-36.88-32-60-2.51-23.59 3.75-49.62 18-69 11.25-15.3 28.22-24.46 46-27 24.01-3.43 45.74 6.3 60 27Z" fill="url(#face-eye-white)" stroke="none" stroke-width="5.5"/>
+          <g id="face-gaze-right" transform="translate(-2.261 0) translate(853.507 394.189) scale(1.15 1) translate(-853.507 -394.189)">
+            <path d="M889 379c7.92 31.15 4.93 59.83-9 78-9.1 11.87-23.93 12.74-36 4-16.42-11.89-27.12-33.96-30-57-3.12-24.96 3.69-52.43 17-65 4.68-4.42 10-6.52 16-7 19.25-1.54 34.96 19.31 42 47Z" fill="url(#face-iris)"/>
+            <path d="M884 373c7.85 26.69 6.86 54.28-4 72-7.9 12.89-19.82 14.7-32 6-15.82-11.3-25.6-31.14-29-53-3.61-23.21 1.68-48.45 14-60 3.68-3.45 9-5.5 14-6 15.1-1.51 29.95 17.03 37 41Z" fill="url(#face-pupil)"/>
+            <path d="M843 335c-7 12-10.6 28.99-11 47-.6 27.01 5 49 16 65-15-11-24.8-31.88-28-53-1.8-11.88.03-23.57 5-35 5.07-11.66 11-21 18-24Z" opacity=".25" fill="#092440"/>
+            <path d="M875 458c-11.88 10.26-25 4-34-4 12 8 24.18 7.33 33-1 9.18-8.67 14-24 16-42 1 20-4.88 38.26-15 47Z" fill="#ffe092"/>
+            <ellipse cx="855.7" cy="355.8" rx="11.2" ry="16.1" transform="rotate(-8 855.7 355.8)" fill="#fffefa"/>
+            <ellipse cx="855" cy="355.2" rx="8.5" ry="13.2" fill="#fff"/>
+            <ellipse cx="877.4" cy="402.5" rx="5.7" ry="7" transform="rotate(-9 877.4 402.5)" fill="#fffef8"/>
+          </g>
+          <path d="M891 338c17.05 24.75 22.3 55.26 17 86-4.65 26.97-19 49-42 57-23 8-48.33.84-67-14-20.23-16.08-29.54-36.88-32-60-2.51-23.59 3.75-49.62 18-69 11.25-15.3 28.22-24.46 46-27 24.01-3.43 45.74 6.3 60 27Z" fill="none" stroke="#071216" stroke-width="5.5"/>
+        </g>
+      </g>
+      <use href="#face" fill="none" stroke="#03142c" stroke-linejoin="round" stroke-width="8"/>
+    </g>
+    <defs>
+      <linearGradient id="cap-crown" x1="546" y1="77" x2="653" y2="350" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#364153"/>
+        <stop offset=".53" stop-color="#273246"/>
+        <stop offset="1" stop-color="#17263e"/>
+      </linearGradient>
+      <linearGradient id="cap-piping" x1="354" y1="187" x2="948" y2="169" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#414f66"/>
+        <stop offset=".48" stop-color="#606b7e"/>
+        <stop offset="1" stop-color="#48566d"/>
+      </linearGradient>
+      <linearGradient id="cap-left-light" x1="359" y1="220" x2="490" y2="149" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#485366"/>
+        <stop offset="1" stop-color="#333e50"/>
+      </linearGradient>
+      <linearGradient id="cap-band" x1="548" y1="242" x2="873" y2="281" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#384456"/>
+        <stop offset=".48" stop-color="#3e495c"/>
+        <stop offset=".86" stop-color="#28384f"/>
+        <stop offset="1" stop-color="#21334e"/>
+      </linearGradient>
+      <linearGradient id="cap-silver" x1="632" y1="250" x2="646" y2="282" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#dedbd6"/>
+        <stop offset=".52" stop-color="#c8c7c6"/>
+        <stop offset="1" stop-color="#aab0b8"/>
+      </linearGradient>
+      <linearGradient id="cap-visor" x1="508" y1="288" x2="650" y2="401" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#3a4558"/>
+        <stop offset=".58" stop-color="#273347"/>
+        <stop offset="1" stop-color="#17273f"/>
+      </linearGradient>
+      <linearGradient id="cap-visor-light" x1="436" y1="358" x2="575" y2="281" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#536074"/>
+        <stop offset="1" stop-color="#3f4c61"/>
+      </linearGradient>
+      <linearGradient id="cap-button" x1="835" y1="239" x2="855" y2="272" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#fcf7eb"/>
+        <stop offset=".45" stop-color="#d6d5d3"/>
+        <stop offset="1" stop-color="#9da3ad"/>
+      </linearGradient>
+    </defs>
+    <g id="chauffeur-cap" transform="rotate(.9 356 426) matrix(1.05075 -.00885 .00885 1.05075 -42.69 12.05)">
+      <use href="#cap-top" fill="url(#cap-crown)" stroke="#03142c" stroke-linejoin="round" stroke-width="10"/>
+      <path d="M329 275c11.68-51.53 47.15-96.08 91-132 50.32-41.22 106.64-68.82 161-76 51.18-6.76 89.72-1.57 126 7 87.42 20.65 176.19 60.24 237 100 16.9 11.05 26 23 28 37-10-16-24.39-22.47-43-34-74.65-46.25-149.89-75.78-226-92-46.22-9.85-85.54-9.94-123-5-55.28 7.29-106.98 30.87-153 68-42.5 34.29-77.05 76.67-88 128-5.09 23.86-5 39 2 54-13-14-17.1-32.5-12-55Z" fill="url(#cap-piping)"/>
+      <path d="M503 104c52.25-21.45 98.35-29.18 146-25 64.75 5.68 125.73 25.45 187 52 58.87 25.51 103 50 124 66-28-13-60.45-17.21-92-25-49.37-12.19-96.3-21.1-147-25-65-5-126.62 5.85-180 31-48.18 22.7-85.95 45.62-116 70-22.63 18.36-51 7-44-52 26-39 76.79-73.44 122-92Z" opacity=".59" fill="url(#cap-left-light)"/>
+      <path d="M382 194c-8 29-2.81 52.66 13 60 12.17 5.65 27-3 38-9-11 24-22 55-24 83l4 16c-25 6-53.16 2.58-70-11-14.36-11.58-13.82-30.29-4-57 15.14-41.18 31-65 43-82Z" opacity=".61" fill="#243148"/>
+      <use href="#cap-base" fill="url(#cap-band)" stroke="#03142c" stroke-linejoin="round" stroke-width="6"/>
+      <path d="M493 264c54.37-24.92 123.05-44.73 189-52 58.42-6.44 110-3 150 6-54-8-103.26-8.13-150-2-74.57 9.78-137.52 28.09-189 53-42.18 20.41-69 43-82 66 5-24 40.35-51.91 82-71Z" opacity=".56" fill="#657083"/>
+      <path d="M893 243c13.96 9.73 16.2 20.04 12 36l-5 19c-16-12-25.26-17.06-34-20-2.08-.7-1.27-2.28 0-4.5 16.55-28.93-10-50.5-68-62.5 43 6 76.09 18.82 95 32Z" opacity=".55" fill="#34445c"/>
+      <use href="#cap-peak" fill="#07162d" stroke="#03142c" stroke-linejoin="round" stroke-width="6"/>
+      <path d="M586 280c76.84-18.27 153-24 219-17-23 25-52.16 48.11-92 63-57.82 21.61-114.11 34.91-168 44.31-70.67 12.32-131.39 25.03-168.94 27.32C391 382 402 362.5 416 351c42.84-35.19 106.24-55.84 170-71Z" fill="url(#cap-visor)"/>
+      <path d="M526 301l36-14c-29 21-53 48-74 76-35 7-62 15-85 19 32-34 80.52-64.48 123-81Z" fill="url(#cap-visor-light)"/>
+      <path d="M436 375c26-28 50-55 88-73-19 21-32 42-41 62Z" opacity=".3" fill="#626c7b"/>
+      <path d="M566 286c53.39-20.1 108-22 157-22-7 20-19 43-38 67-60.29 20.6-121.43 26-190 38l-12.1 2.1c1.7-2.7 3.34-5.44 5.1-8.1 21.93-33.05 46.63-65.19 78-77Z" opacity=".4" fill="#536072"/>
+      <path d="M795 269l12-2c-27 29-62.91 48.54-101 63-67.83 25.75-124.63 33.61-182 44-71.45 12.94-118 22-147.94 23.51C399 387 443.63 377.99 495 369c68.57-12 129.71-17.4 190-38 61.49-21.01 87-40 110-62Z" opacity=".62" fill="#647084"/>
+      <g opacity=".64">
+        <path d="M376.06 397.51c7.44-4.71 14.96-7.69 24.7-9.97l.68 2.92c-9.73 2.28-17.94 2.34-25.38 7.05Z" fill="#a0a6b1"/>
+        <path d="M401.1 389c34.29-8.03 79.11-15.43 128.9-24 62.4-10.74 124.49-20.95 177-39 44.19-15.19 72-35 90-53" fill="none" stroke="#a0a6b1" stroke-linecap="round" stroke-width="3"/>
+      </g>
+      <path d="M557 267c83.29-26.21 164.76-33.62 233-28 16.64 1.37 30 2 45 6l-2 22c-16-3-33.94-5.35-53-6-69.2-2.36-147.45 8.78-216 29-69.94 20.63-121 44-149 68l-3-11c27-35 83.51-60.65 145-80Z" fill="url(#cap-silver)" stroke="none" stroke-linejoin="round" stroke-width="5"/>
+      <path d="M413 346c30-33 82.82-56.56 142-75 79.11-24.65 164.4-35.6 237-29 14.96 1.36 28 2 40 5" fill="none" stroke="#f3ede2" stroke-linecap="round" stroke-width="3.6"/>
+      <path d="M557 281c53.18-15.81 110-26 158-26 14 0 14.04-11 3-11-58 0-116.9 11.3-167 28-60.9 20.3-105 44-132 78 34-29 79.27-51.54 138-69Z" opacity=".45" fill="#e5e1da"/>
+      <path d="M566 285c74.67-22.29 150.2-33.48 215-27l50 5 1 4c-72-14-177.67-.27-267 25-59.53 16.84-112 40-150 66 1.67-2 2.95-4.39 5-6 34.73-27.35 86.07-49.11 146-67Z" opacity=".58" fill="#aab0ba"/>
+      <path d="M557 267c83.29-26.21 164.76-33.62 233-28 16.64 1.37 30 2 45 6l-2 22c-16-3-33.94-5.35-53-6-69.2-2.36-147.45 8.78-216 29-69.94 20.63-121 44-149 68l-3-11c27-35 83.51-60.65 145-80Z" fill="none" stroke="#03142c" stroke-linejoin="round" stroke-width="5"/>
+      <path d="M827 255c1.07 14.98 9.06 22.75 20 21 13.94-2.23 20.17-14.79 17-28-2.87-11.96-7.96-17.96-19-17-11.96 1.04-18.93 10.98-18 24Z" fill="#06172c"/>
+      <path d="M832 256c1 9 7.01 15.94 15 15 9.01-1.06 13.76-9.96 11-21-2.24-8.96-7.01-14.94-15-14-9.01 1.06-12 11-11 20Z" fill="url(#cap-button)" stroke="#aaaeb6" stroke-width="1.4"/>
+      <path d="M834 251c0 2 2.65 3.15 3 0 .66-5.94 3.05-7.9 8-9 4.05-.9 1.95-5.35-3-4-6.05 1.65-8 7-8 13Z" fill="#fffdf4"/>
+      <path d="M836 258c4 11 16 12 21-1-1 10-5.94 14.46-11 14-5.94-.54-10-4-10-13Z" opacity=".63" fill="#f0eee5"/>
+    </g>
+    <defs>
+      <linearGradient id="lettering-green" x1="500" y1="143" x2="511" y2="244" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#c6e593"/>
+        <stop offset=".4" stop-color="#8dca59"/>
+        <stop offset=".75" stop-color="#8fd05a"/>
+        <stop offset="1" stop-color="#74b84a"/>
+      </linearGradient>
+      <linearGradient id="lettering-silver" x1="663" y1="104" x2="673" y2="193" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#f5f8fb"/>
+        <stop offset=".32" stop-color="#dde4eb"/>
+        <stop offset=".69" stop-color="#cbd3dc"/>
+        <stop offset="1" stop-color="#a5afbc"/>
+      </linearGradient>
+      <g id="lettering-frog">
+        <path d="M490.8 157l-15.9 3.3-4.7 26.2 15.4-5.6c-1 6.3-4.2 9.1-16.6 13.6-3.9 20.3-9.08 38.45-20.2 46.6-6.29 4.61-14.25 6.05-18.5-.1-4.25-6.15-.68-15.74 3.9-16 4.23-.24 6.1 3.2 4.6 7.3 9.9 7.3 15.2-17.7 18.4-32.1l-11 5.2c.1-7.4 4.3-10.7 13.1-15.3l5.2-27.4c-11.9 3.4-23.51 9.93-21.8 16.9 .92 3.75 5.5 2.3 7.6.7 2.1 5.3-2.8 8.2-7.4 8.2-9.7 0-11.34-7.55-7.7-15.9 8.3-19.04 34.3-24.84 53.3-29.1 8.92-2 14.8-3.4 20.1-5.4-2 10.3-5.61 16.37-17.8 18.9Z" transform="translate(2.25 9.00) rotate(-7.00 467.2 192.6)" fill-rule="evenodd"/>
+        <path d="M495.7 180.9c-6.6 1.1-4.39-7.81-.1-11.4 5.7-4.77 9.7-2.4 8 3.5 6.9-.2 11.69-2.6 14.6 0 1.88 1.68-.56 7.69-1.8 12.3l-3.9 14.5c-2.09 7.77 4.2 3.8 12.2-8.4l4.3 1.8c-7.4 14.9-16.4 21.9-22.9 15.4-4.2-4.2-.1-17.2 2.9-28.2l-5.6 1.5c-4.8 15.7-12.1 29.2-21.4 36l-5.2-5.1c9.2-9.6 15.5-22.1 18.9-31.9Z" transform="translate(1.33 5.34) rotate(-5.39 502.9 191.4)" fill-rule="evenodd"/>
+        <path d="M520.8 187.2c-3.24 11.45 1.32 18.47 10.6 15.8 12.13-3.49 20-15.9 24.5-26.2 2.9.4 5.3-.7 7.2-3.1l-1.6-3.3c-1.9 1.4-3.5 1.2-4.8.3 1.8-6.8-1.9-10-8.2-11.2-12.6-2.4-23.58 13.14-27.7 27.7ZM531.9 186.4c-2.09 7.9 1.78 9.79 6.4 4.4 3.78-4.41 7.1-10.9 8.2-15.7-3.6-.8-4.1-2.8-2-6.1-4.8-3-10.6 9.84-12.6 17.4Z" transform="translate(0.60 2.39) rotate(-3.61 540.4 181.3)" fill-rule="evenodd"/>
+        <path d="M554.3 175.3c-3.08 11.49 2.34 17.82 9.8 13.9 4.32-2.27 7.5-5.7 10.5-9.6l-2.9 13.1c-9.8 5.3-20.3 12.19-19 20.5 1.48 9.46 15.06 7.03 22.8-2.1 4.9-5.78 7.9-14.2 10.5-22.7 6.7-5.3 12.4-11.8 15.2-19.3l-3.1-3.4c-3.8 5.9-7 10.5-10.9 13.3l7-28.5c-4.4-.4-8.6.7-10.6 4.1-1.3-1.8-3.33-2.19-5.5-2.6-10.85-2.05-20.57 11.25-23.8 23.3ZM576.3 160.7c-4.34-2.23-10.09 8.67-11.9 16.4-1.92 8.2 2.77 6.58 6.7.8 2.91-4.28 8.1-15.71 5.2-17.2ZM569.4 201.1c-5.8 3.2-10.96 7.18-9.8 10.9 1.74 5.58 8.8-4.8 9.8-10.9Z" transform="translate(0.19 0.78) rotate(-2.06 576.2 186.2)" fill-rule="evenodd"/>
+      </g>
+      <g id="lettering-pilot">
+        <path d="M616.9 122.7c5.1-4 11.8-6.1 16.2-4.3l-8.1 33.2c17.8-3.7 29.81-24 21.7-35.8-8.22-11.96-29.22-3.13-40.4 8.9-5.79 6.23-8.7 16.1-.4 15.6-.3 6.5-6.22 9.03-11.5 4.5-10.7-9.18 1.15-26.7 13.7-34.7 12.55-8 29.01-12.27 41.3-6.7 15.71 7.12 16.44 24.07 8 37.7-8.05 13-21 18.5-35.3 19.5l-8 28.7-13.4 3.9Z" transform="translate(0.01 0.06) rotate(0.56 624.5 145.4)" fill-rule="evenodd"/>
+        <path d="M666.6 132.3c0 3.8 3.22 6.03 6.9 5.4 4.03-.69 6.95-4.77 6.5-8.2-.35-2.67-1.74-4.6-5.1-4.8-5.04-.3-8.3 3.8-8.3 7.6ZM676.2 145.5l-7.3 23.5c-2.19 7.05 1.42 6.9 5.5 2.2 3.75-4.32 7.2-9.4 9.5-13.1l3.4 2.7c-8.8 15.8-17.32 24.25-25.3 21-8.52-3.47-5.1-10.7 3.5-34.5Z" transform="translate(0.29 1.15) rotate(2.50 670.3 154.8)" fill-rule="evenodd"/>
+        <path d="M711.38 153.7l1.62 3.6c-12.5 15.1-22.02 25.81-30.2 21.6-8.86-4.56-2.78-22.56 2.7-36.1 6.33-15.64 14.48-31.64 22-27.5 10.39 5.72-6.4 27.9-17.2 45.1-5.94 9.46-1.58 13.2 4 7.5 3.89-3.97 7.73-9.58 17.08-14.2ZM693.3 148.2c6-7.8 12-20.3 11.3-24.6-2.4-1.5-9.3 18.3-11.3 24.6Z" transform="translate(0.64 2.56) rotate(3.73 696.0 147.2)" fill-rule="evenodd"/>
+        <path d="M703.7 167.3c-2.02 10.33 5.01 14.99 13.4 10.7 9.27-4.74 15.1-13.4 18.2-23.4 6.2.7 11-2.8 14.7-6.9l-.93-4.32c-4.62 5.06-8.91 6.96-12.57 6.52 .1-4.1-3.89-6.9-9.8-6.9-11 0-20.64 12.23-23 24.3ZM713.4 166.3c-.83 6.04 2.81 6.81 6.6 2.8 3.1-3.28 5.9-8.7 6.6-12.6-4.2-.4-4.7-2.4-2.7-4.8-4-2.2-9.52 7.47-10.5 14.6Z" transform="translate(1.10 4.41) rotate(4.90 725.9 162.5)" fill-rule="evenodd"/>
+        <path d="M767.9 122l-3.7 11.1 10.2-.6-2.8 8.6-10.3.8-7.2 22c-2.52 7.7.68 9.74 6.3 4.7 4.07-3.65 7.4-7.7 9.8-11.1l2.9 3.9c-7.4 12.9-18.22 22.49-27.3 16.1-7.19-5.06-2.5-18.4 2.7-34.2l-7.8.5 3.2-8.5 7.5-.4 5.1-11.9Z" transform="translate(1.86 7.46) rotate(6.37 756.5 153.1)" fill-rule="evenodd"/>
+      </g>
+    </defs>
+    <g id="frogpilot-wordmark" transform="rotate(.9 356 426) matrix(1.05075 -.00885 .00885 1.05075 -42.69 12.05) translate(10 -14)" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(1.4 1.8)" opacity=".8" fill="#061020" stroke="#061020" stroke-width="1.2">
+        <use href="#lettering-frog" />
+        <use href="#lettering-pilot" />
+      </g>
+      <use href="#lettering-frog" fill="none" stroke="#071426" stroke-width="1.2"/>
+      <use href="#lettering-pilot" fill="none" stroke="#071426" stroke-width="1.2"/>
+      <use href="#lettering-frog" fill="url(#lettering-green)"/>
+      <use href="#lettering-pilot" fill="url(#lettering-silver)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,486 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="132 17 736 736" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Developer</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) Discord role icon: a frog in thick black glasses behind a laptop with a frog sticker and code-bracket sticker, a yellow rubber duck perched on top.
+  </desc>
+  <defs>
+    <linearGradient id="pupil" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#001222"/>
+      <stop offset=".57" stop-color="#001329"/>
+      <stop offset="1" stop-color="#000c1d"/>
+    </linearGradient>
+    <linearGradient id="eye-rim" x1="0" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#fff0a8"/>
+      <stop offset=".56" stop-color="#f9c24d"/>
+      <stop offset="1" stop-color="#ffcf62"/>
+    </linearGradient>
+    <linearGradient id="eye-sclera" x1="0" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#dde2e4"/>
+      <stop offset=".4" stop-color="#fcfdfe"/>
+      <stop offset="1" stop-color="#f0f3f4"/>
+    </linearGradient>
+    <linearGradient id="lip-shadow" x1="489" y1="442" x2="489" y2="458" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#729d47" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#729d47" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#729d47" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="body-skin" x1="300" y1="500" x2="711" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#75c25a"/>
+      <stop offset=".42" stop-color="#66b84c"/>
+      <stop offset=".74" stop-color="#59a641"/>
+      <stop offset="1" stop-color="#43832e"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#3a4356"/>
+      <stop offset=".45" stop-color="#1c2230"/>
+      <stop offset="1" stop-color="#0d121c"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="260" y1="500" x2="740" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a6888"/>
+      <stop offset=".5" stop-color="#46536e"/>
+      <stop offset="1" stop-color="#343f57"/>
+    </linearGradient>
+    <linearGradient id="duck" x1="-120" y1="-160" x2="130" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff27a"/>
+      <stop offset=".45" stop-color="#ffd83a"/>
+      <stop offset="1" stop-color="#f6b520"/>
+    </linearGradient>
+    <linearGradient id="beak" x1="-146" y1="-124" x2="-84" y2="-82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffab3d"/>
+      <stop offset="1" stop-color="#f0711c"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="290" y1="506" x2="700" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e3e9ef"/>
+      <stop offset=".5" stop-color="#c3cdd7"/>
+      <stop offset="1" stop-color="#a1aebc"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="762" x2="0" y2="794" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9eabb9"/>
+      <stop offset="1" stop-color="#76838f"/>
+    </linearGradient>
+    <linearGradient id="lidtop" x1="0" y1="492" x2="0" y2="506" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#dfe7ee"/>
+    </linearGradient>
+    <clipPath id="head-clip">
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z"/>
+    </clipPath>
+    <linearGradient id="jaw-shade" x1="213" y1="0" x2="787" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#488436" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#407b30" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#488436" stop-opacity=".45"/>
+    </linearGradient>
+    <clipPath id="body-clip">
+      <path d="M 352 476 C 336 491 318 512 303 536 C 288 560 265.94 591.97 250 625 C 237.95 649.98 231 671.98 231 700 L 231 750 L 769 750 L 769 700 C 769 671.98 762.05 649.98 750 625 C 734.06 591.97 712 560 697 536 C 682 512 664 491 648 476 L 352 476 Z"/>
+    </clipPath>
+    <clipPath id="lens-l">
+      <path d="M296 160h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30"/>
+    </clipPath>
+    <clipPath id="lens-r">
+      <path d="M622 160h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30"/>
+    </clipPath>
+    <clipPath id="frame-l">
+      <path d="M290 136h94q46 0 46 46v92q0 46-46 46h-94q-46 0-46-46v-92q0-46 46-46m6 24h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="frame-r">
+      <path d="M616 136h94q46 0 46 46v92q0 46-46 46h-94q-46 0-46-46v-92q0-46 46-46m6 24h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="lid-clip">
+      <path d="M 342 506 L 658 506 Q 681.96 506 684.9 529.8 L 711.1 742.2 Q 714.04 766 690 766 L 310 766 Q 285.96 766 288.9 742.2 L 315.1 529.8 Q 318.04 506 342 506"/>
+    </clipPath>
+    <clipPath id="lidtop-clip">
+      <path d="M 330.2 507 C 331.2 498.6 338.4 492 352 492 H 648 C 661.6 492 668.8 498.6 669.8 507Z"/>
+    </clipPath>
+    <clipPath id="arm-l">
+      <path d="M200 560h140v194l-42-2c-50-62-60-102-48-127l-50-15Z"/>
+    </clipPath>
+    <clipPath id="arm-r">
+      <path d="M800 560H660v194l42-2c50-62 60-102 48-127l50-15Z"/>
+    </clipPath>
+    <clipPath id="dev-trim">
+      <path d="M0 0h1000v1000H0Zm250 625c-12 25-2 65 48 127v78H150V579Zm500 0c12 25 2 65-48 127v78h148V579Z" clip-rule="evenodd"/>
+    </clipPath>
+    <radialGradient id="skin" cx="0" cy="0" r="1" gradientTransform="translate(500 279) scale(573 470)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#75c25a"/>
+      <stop offset=".42" stop-color="#66b84c"/>
+      <stop offset=".74" stop-color="#59a641"/>
+      <stop offset="1" stop-color="#43832e"/>
+    </radialGradient>
+    <radialGradient id="nose-dimple">
+      <stop stop-color="#427b32"/>
+      <stop offset=".55" stop-color="#4b8936"/>
+      <stop offset=".85" stop-color="#5a9c40"/>
+      <stop offset="1" stop-color="#6bb24b"/>
+    </radialGradient>
+    <radialGradient id="cheek-light">
+      <stop stop-color="#a2d16f" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#a2d16f" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#a2d16f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="muzzle" cx="500" cy="425" r="283" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aacf80"/>
+      <stop offset=".5" stop-color="#a2ca73"/>
+      <stop offset="1" stop-color="#8abb61"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="500" cy="540" r="320" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 540) scale(1 .5) translate(-500 -540)">
+      <stop offset="0" stop-color="#9ff4ff" stop-opacity=".85"/>
+      <stop offset=".45" stop-color="#8aeeff" stop-opacity=".5"/>
+      <stop offset=".75" stop-color="#7ae6ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#7ae6ff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="smile-mask" x="100" y="17" width="800" height="800" maskUnits="userSpaceOnUse">
+      <rect x="100" y="17" width="800" height="800" fill="#fff"/>
+      <path d="M 335 390 C 355.98 405.17 379.23 413.69 406.44 413.69 C 441.59 413.69 455.34 401.75 500 401.75 C 544.66 401.75 558.41 413.69 593.56 413.69 C 620.77 413.69 644.02 405.17 665 390" fill="none" stroke="#000" stroke-linecap="round" stroke-width="8"/>
+    </mask>
+    <linearGradient id="arm-shade" x1="272.14" y1="670.59" x2="329.86" y2="679.41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3f7d2e" stop-opacity="0"/>
+      <stop offset=".071" stop-color="#3f7d2e" stop-opacity=".007"/>
+      <stop offset=".143" stop-color="#3f7d2e" stop-opacity=".024"/>
+      <stop offset=".214" stop-color="#3f7d2e" stop-opacity=".062"/>
+      <stop offset=".286" stop-color="#3f7d2e" stop-opacity=".124"/>
+      <stop offset=".357" stop-color="#3f7d2e" stop-opacity=".194"/>
+      <stop offset=".429" stop-color="#3f7d2e" stop-opacity=".246"/>
+      <stop offset=".5" stop-color="#3f7d2e" stop-opacity=".265"/>
+      <stop offset=".571" stop-color="#3f7d2e" stop-opacity=".246"/>
+      <stop offset=".643" stop-color="#3f7d2e" stop-opacity=".194"/>
+      <stop offset=".714" stop-color="#3f7d2e" stop-opacity=".124"/>
+      <stop offset=".786" stop-color="#3f7d2e" stop-opacity=".062"/>
+      <stop offset=".857" stop-color="#3f7d2e" stop-opacity=".024"/>
+      <stop offset=".929" stop-color="#3f7d2e" stop-opacity=".007"/>
+      <stop offset="1" stop-color="#3f7d2e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lid-shade" x1="681.51" y1="636.61" x2="743.49" y2="629.39" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d111a" stop-opacity="0"/>
+      <stop offset=".071" stop-color="#0d111a" stop-opacity=".009"/>
+      <stop offset=".143" stop-color="#0d111a" stop-opacity=".032"/>
+      <stop offset=".214" stop-color="#0d111a" stop-opacity=".086"/>
+      <stop offset=".286" stop-color="#0d111a" stop-opacity=".168"/>
+      <stop offset=".357" stop-color="#0d111a" stop-opacity=".252"/>
+      <stop offset=".429" stop-color="#0d111a" stop-opacity=".309"/>
+      <stop offset=".5" stop-color="#0d111a" stop-opacity=".328"/>
+      <stop offset=".571" stop-color="#0d111a" stop-opacity=".309"/>
+      <stop offset=".643" stop-color="#0d111a" stop-opacity=".252"/>
+      <stop offset=".714" stop-color="#0d111a" stop-opacity=".168"/>
+      <stop offset=".786" stop-color="#0d111a" stop-opacity=".086"/>
+      <stop offset=".857" stop-color="#0d111a" stop-opacity=".032"/>
+      <stop offset=".929" stop-color="#0d111a" stop-opacity=".009"/>
+      <stop offset="1" stop-color="#0d111a" stop-opacity="0"/>
+    </linearGradient>
+    <path id="cuff-left" d="M220 597c32 10 70 20 110 26"/>
+    <path id="cuff-right" d="M780 597c-32 10-70 20-110 26"/>
+    <linearGradient id="screen-wash" x1="0" y1="440" x2="0" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8ff0ff" stop-opacity="0"/>
+      <stop offset=".062" stop-color="#8ff0ff" stop-opacity=".014"/>
+      <stop offset=".125" stop-color="#8ff0ff" stop-opacity=".048"/>
+      <stop offset=".188" stop-color="#8ff0ff" stop-opacity=".12"/>
+      <stop offset=".25" stop-color="#8ff0ff" stop-opacity=".225"/>
+      <stop offset=".312" stop-color="#8ff0ff" stop-opacity=".33"/>
+      <stop offset=".375" stop-color="#8ff0ff" stop-opacity=".402"/>
+      <stop offset=".438" stop-color="#8ff0ff" stop-opacity=".436"/>
+      <stop offset=".5" stop-color="#8ff0ff" stop-opacity=".444"/>
+      <stop offset=".562" stop-color="#8ff0ff" stop-opacity=".436"/>
+      <stop offset=".625" stop-color="#8ff0ff" stop-opacity=".402"/>
+      <stop offset=".688" stop-color="#8ff0ff" stop-opacity=".33"/>
+      <stop offset=".75" stop-color="#8ff0ff" stop-opacity=".225"/>
+      <stop offset=".812" stop-color="#8ff0ff" stop-opacity=".12"/>
+      <stop offset=".875" stop-color="#8ff0ff" stop-opacity=".048"/>
+      <stop offset=".938" stop-color="#8ff0ff" stop-opacity=".014"/>
+      <stop offset="1" stop-color="#8ff0ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="screen-glow" opacity=".75" fill="#8ff0ff">
+      <rect x="293.5" y="476.5" width="413" height="107" rx="39.2" fill-opacity=".05"/>
+      <rect x="299.7" y="482.7" width="400.5" height="94.5" rx="34.3" fill-opacity=".053"/>
+      <rect x="303.2" y="486.2" width="393.6" height="87.6" rx="31.7" fill-opacity=".056"/>
+      <rect x="305.8" y="488.8" width="388.4" height="82.4" rx="29.8" fill-opacity=".059"/>
+      <rect x="307.9" y="490.9" width="384.1" height="78.1" rx="28.3" fill-opacity=".062"/>
+      <rect x="309.8" y="492.8" width="380.3" height="74.3" rx="27" fill-opacity=".067"/>
+      <rect x="311.6" y="494.6" width="376.9" height="70.9" rx="25.8" fill-opacity=".071"/>
+      <rect x="313.2" y="496.2" width="373.6" height="67.6" rx="24.8" fill-opacity=".077"/>
+      <rect x="314.7" y="497.7" width="370.5" height="64.5" rx="23.7" fill-opacity=".083"/>
+      <rect x="316.2" y="499.2" width="367.5" height="61.5" rx="22.8" fill-opacity=".091"/>
+      <rect x="317.8" y="500.8" width="364.5" height="58.5" rx="21.9" fill-opacity=".1"/>
+      <rect x="319.3" y="502.3" width="361.5" height="55.5" rx="21" fill-opacity=".111"/>
+      <rect x="320.8" y="503.8" width="358.4" height="52.4" rx="20.1" fill-opacity=".125"/>
+      <rect x="322.4" y="505.4" width="355.1" height="49.1" rx="19.2" fill-opacity=".143"/>
+      <rect x="324.2" y="507.2" width="351.7" height="45.7" rx="18.2" fill-opacity=".167"/>
+      <rect x="326.1" y="509.1" width="347.9" height="41.9" rx="17.3" fill-opacity=".2"/>
+      <rect x="328.2" y="511.2" width="343.6" height="37.6" rx="16.2" fill-opacity=".25"/>
+      <rect x="330.8" y="513.8" width="338.4" height="32.4" rx="15" fill-opacity=".333"/>
+      <rect x="334.3" y="517.3" width="331.5" height="25.5" rx="13.6" fill-opacity=".5"/>
+      <rect x="340.5" y="523.5" width="319" height="13" rx="11.4"/>
+    </g>
+    <path id="frame-rings" d="M 293 148 H 381 A 38 38 0 0 1 419 186 V 273 A 38 38 0 0 1 381 311 H 293 A 38 38 0 0 1 255 273 V 186 A 38 38 0 0 1 293 148 Z M 619 148 H 707 A 38 38 0 0 1 745 186 V 273 A 38 38 0 0 1 707 311 H 619 A 38 38 0 0 1 581 273 V 186 A 38 38 0 0 1 619 148 Z"/>
+    <path id="bridge" d="M426 246c36-14 112-14 148 0"/>
+    <clipPath id="duck-body-clip">
+      <path d="M -72 -81.8 C -94.05 -73.32 -107.34 -58.04 -107.34 -38.48 C -107.34 -28.35 -103.42 -14.21 -92.58 -9.65 C -72.87 -1.36 -37.82 2 1 2 C 40.18 2 74.97 -1.8 95.47 -9.89 C 111.75 -16.31 131.13 -40.45 131.13 -67.28 C 131.13 -71.9 127.4 -75.7 123.2 -75.7 C 114.1 -75.7 113.1 -63.7 91.3 -63.7 C 60.4 -63.7 50 -75.33 -20 -85.5 L -45 -110 Z"/>
+    </clipPath>
+    <clipPath id="duck-head-clip">
+      <circle cx="-40" cy="-104" r="53"/>
+    </clipPath>
+    <radialGradient id="duck-shade">
+      <stop offset="0" stop-color="#0d1a2a" stop-opacity=".33"/>
+      <stop offset=".125" stop-color="#0d1a2a" stop-opacity=".323"/>
+      <stop offset=".25" stop-color="#0d1a2a" stop-opacity=".302"/>
+      <stop offset=".375" stop-color="#0d1a2a" stop-opacity=".267"/>
+      <stop offset=".5" stop-color="#0d1a2a" stop-opacity=".219"/>
+      <stop offset=".625" stop-color="#0d1a2a" stop-opacity=".165"/>
+      <stop offset=".75" stop-color="#0d1a2a" stop-opacity=".08"/>
+      <stop offset=".875" stop-color="#0d1a2a" stop-opacity=".016"/>
+      <stop offset="1" stop-color="#0d1a2a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="left-eye-aperture">
+      <path d="M 334.85 164.98 C 368.83 164.98 392.22 198.58 392.22 239.3 C 392.22 262 380.5 284.45 350 284.45 C 340 284.45 330 284.45 320 284.45 C 309 284.45 304.5 288.38 296.92 288.38 C 289.69 288.38 281.73 264.13 281.73 229.61 C 281.73 193.7 302.75 164.98 334.85 164.98 Z"/>
+    </clipPath>
+    <clipPath id="right-eye-aperture">
+      <path d="M 665.15 164.98 C 631.17 164.98 607.78 198.58 607.78 239.3 C 607.78 262 619.5 284.45 650 284.45 C 660 284.45 670 284.45 680 284.45 C 691 284.45 695.5 288.38 703.08 288.38 C 710.31 288.38 718.27 264.13 718.27 229.61 C 718.27 193.7 697.25 164.98 665.15 164.98 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#03142c" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <g id="body" clip-path="url(#dev-trim)">
+      <g id="outfit-body" clip-path="url(#body-clip)">
+        <path d="M200 560h140v194l-42-2c-50-62-60-102-48-127l-50-15Z" fill="url(#body-skin)" stroke="none"/>
+        <g fill="none" stroke-linecap="butt" clip-path="url(#arm-l)">
+          <path d="M 270 604 C 258.2 614.6 249.4 635.4 249.4 652 C 249.4 683.5 274.6 729.6 298 744 C 281 715.8 258.8 677.5 258.8 650 C 258.8 632.5 265.5 622.3 270 604 Z" opacity=".75" fill="#a0cf6b" stroke="none"/>
+          <path d="M 314 590 L 288 760" fill="none" stroke="url(#arm-shade)" stroke-linecap="butt" stroke-width="58.4"/>
+          <g opacity=".236" fill="none" stroke="#1c3a17">
+            <use stroke-opacity=".1" stroke-width="37.1" href="#cuff-left"/>
+            <use stroke-opacity=".111" stroke-width="29.6" href="#cuff-left"/>
+            <use stroke-opacity=".125" stroke-width="25.3" href="#cuff-left"/>
+            <use stroke-opacity=".143" stroke-width="22" href="#cuff-left"/>
+            <use stroke-opacity=".167" stroke-width="19.2" href="#cuff-left"/>
+            <use stroke-opacity=".2" stroke-width="16.7" href="#cuff-left"/>
+            <use stroke-opacity=".25" stroke-width="14.1" href="#cuff-left"/>
+            <use stroke-opacity=".333" stroke-width="11.6" href="#cuff-left"/>
+            <use stroke-opacity=".5" stroke-width="8.7" href="#cuff-left"/>
+            <use stroke-width="4.9" href="#cuff-left"/>
+          </g>
+        </g>
+        <path d="M250 625c-12 25-2 65 48 127" fill="none" stroke-width="4.75"/>
+        <path d="M360 450H200v140h20c32 10 70 20 110 26l30 4.5Z" fill="url(#shirt)" stroke="none"/>
+        <path d="M312 536c-15 24-35 52-46 65l11 3c10-14 23-38 37-64Z" opacity=".55" fill="#8e9cbc" stroke="none"/>
+        <path d="M220 581c32 10 70 20 110 26" fill="none" stroke="#6c7a9a" stroke-width="3"/>
+        <path d="M220 590c32 10 70 20 110 26" fill="none" stroke-width="4.75"/>
+        <path d="M800 560H660v194l42-2c50-62 60-102 48-127l50-15Z" fill="url(#body-skin)" stroke="none"/>
+        <g fill="none" stroke-linecap="butt" clip-path="url(#arm-r)">
+          <path d="M 730 604 L 752 601 V 652.3 C 752 682.2 727.7 730.3 702 744 C 717 715.6 740 677.5 740 650 C 740 632 733.5 622 730 604 Z" opacity=".5" fill="#2f5e27" stroke="none"/>
+          <g opacity=".236" fill="none" stroke="#1c3a17">
+            <use stroke-opacity=".1" stroke-width="37.1" href="#cuff-right"/>
+            <use stroke-opacity=".111" stroke-width="29.6" href="#cuff-right"/>
+            <use stroke-opacity=".125" stroke-width="25.3" href="#cuff-right"/>
+            <use stroke-opacity=".143" stroke-width="22" href="#cuff-right"/>
+            <use stroke-opacity=".167" stroke-width="19.2" href="#cuff-right"/>
+            <use stroke-opacity=".2" stroke-width="16.7" href="#cuff-right"/>
+            <use stroke-opacity=".25" stroke-width="14.1" href="#cuff-right"/>
+            <use stroke-opacity=".333" stroke-width="11.6" href="#cuff-right"/>
+            <use stroke-opacity=".5" stroke-width="8.7" href="#cuff-right"/>
+            <use stroke-width="4.9" href="#cuff-right"/>
+          </g>
+        </g>
+        <path d="M750 625c12 25 2 65-48 127" fill="none" stroke-width="4.75"/>
+        <path d="M 697 500 L 728 766" fill="none" stroke="url(#lid-shade)" stroke-linecap="butt" stroke-width="62.4"/>
+        <path d="M640 450h160v140h-20c-32 10-70 20-110 26l-30 4.5Z" fill="url(#shirt)" stroke="none"/>
+        <path d="M640 450h160v140h-20c-32 10-70 20-110 26l-30 4.5Z" opacity=".3" fill="#0d111a" stroke="none"/>
+        <path d="M780 581c-32 10-70 20-110 26" fill="none" stroke="#4c5873" stroke-width="3"/>
+        <path d="M780 590c-32 10-70 20-110 26" fill="none" stroke-width="4.75"/>
+        <rect x="230" y="440" width="540" height="120" fill="url(#screen-wash)" stroke="none"/>
+      </g>
+      <g stroke="none" clip-path="url(#body-clip)">
+        <use href="#screen-glow"/>
+      </g>
+      <path d="M 352 476 C 336 491 318 512 303 536 C 288 560 265.94 591.97 250 625 C 237.95 649.98 231 671.98 231 700 L 231 750 L 769 750 L 769 700 C 769 671.98 762.05 649.98 750 625 C 734.06 591.97 712 560 697 536 C 682 512 664 491 648 476 L 352 476 Z" fill="none"/>
+    </g>
+    <g id="head">
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z" fill="url(#skin)" stroke="none"/>
+      <g stroke="none" clip-path="url(#head-clip)">
+        <path d="M 230 140 L 262 140 C 249 188 252 240 261.6 270 C 263.4 275.6 264.4 280.5 264.4 286 C 264.4 306 240 320 214 372 L 190 372 L 190 140 Z" opacity=".5" fill="#4f9637"/>
+        <path d="M 232 371 C 230.8 366.5 230.1 361.7 230.1 356.8 C 230.1 331 253 295.6 263.4 295.6 C 266.3 295.6 268.6 299.2 268.6 303.6 C 268.6 308.4 266.4 313.28 263 316 C 248 328 235 345 232 371 Z" fill="#8bc75f"/>
+        <path d="M 263 227 C 264.66 183.34 294.18 145.17 333.86 145.17 C 361.13 145.17 389.57 159.44 405 193 C 381.71 169.47 358.59 162.61 335.66 162.61 C 303.03 162.61 277.77 197.92 263 227 Z" fill="#afd86f"/>
+        <ellipse cx="344" cy="352" rx="43" ry="27" opacity=".8" fill="url(#cheek-light)"/>
+        <g transform="matrix(-1 0 0 1 1000 0)">
+          <path d="M 230 140 L 262 140 C 249 188 252 240 261.6 270 C 263.4 275.6 264.4 280.5 264.4 286 C 264.4 306 240 320 214 372 L 190 372 L 190 140 Z" opacity=".5" fill="#4f9637"/>
+          <path d="M 232 371 C 230.8 366.5 230.1 361.7 230.1 356.8 C 230.1 331 253 295.6 263.4 295.6 C 266.3 295.6 268.6 299.2 268.6 303.6 C 268.6 308.4 266.4 313.28 263 316 C 248 328 235 345 232 371 Z" fill="#8bc75f"/>
+          <path d="M 263 227 C 264.66 183.34 294.18 145.17 333.86 145.17 C 361.13 145.17 389.57 159.44 405 193 C 381.71 169.47 358.59 162.61 335.66 162.61 C 303.03 162.61 277.77 197.92 263 227 Z" fill="#afd86f"/>
+          <ellipse cx="344" cy="352" rx="43" ry="27" opacity=".8" fill="url(#cheek-light)"/>
+        </g>
+        <path d="M 208 352 C 229.34 438.43 335.02 503.53 500 503.53 C 664.98 503.53 770.66 438.43 792 352 L 820 352 L 820 560 L 180 560 L 180 352 Z" fill="url(#jaw-shade)"/>
+        <path d="M 442.4 209.1 C 461 205 480.6 202.8 500 202.8 C 519.4 202.8 539 205 557.6 209.1" opacity=".65" fill="none" stroke="#a2d370" stroke-linecap="round" stroke-width="5.25"/>
+        <path d="M 335 390 C 332.63 389.36 328.92 388.77 324.88 388.77 C 308.66 388.77 279.41 399.76 279.41 425.19 C 279.41 485.38 417.54 514 500 514 C 582.46 514 720.59 485.38 720.59 425.19 C 720.59 399.76 691.34 388.77 675.12 388.77 C 671.08 388.77 667.37 389.36 665 390 C 644.02 405.17 620.77 413.69 593.56 413.69 C 558.41 413.69 544.66 401.75 500 401.75 C 455.34 401.75 441.59 413.69 406.44 413.69 C 379.23 413.69 355.98 405.17 335 390 Z" fill="url(#muzzle)"/>
+        <path d="M 337 388.9 C 357 403 380 411.7 406.44 411.7 C 441.59 411.7 455.34 399.75 500 399.75 C 544.66 399.75 558.41 411.7 593.56 411.7 C 620 411.7 643 403 663 388.9 L 665 391 C 645 406.5 621 420.4 592 420.4 C 556 420.4 544 408.4 500 408.4 C 456 408.4 444 420.4 408 420.4 C 379 420.4 355 406.5 335 391 Z" opacity=".6" fill="#72a749"/>
+        <path d="M 452 443.5 C 481 450 519 450 548 443.5 C 524 457 476 457 452 443.5 Z" fill="url(#lip-shadow)"/>
+      </g>
+      <g id="eyes">
+        <g id="left-eye">
+          <path d="M 334.85 164.98 C 368.83 164.98 392.22 198.58 392.22 239.3 C 392.22 262 380.5 284.45 350 284.45 C 340 284.45 330 284.45 320 284.45 C 309 284.45 304.5 288.38 296.92 288.38 C 289.69 288.38 281.73 264.13 281.73 229.61 C 281.73 193.7 302.75 164.98 334.85 164.98 Z" fill="url(#eye-sclera)" stroke="none"/>
+          <g stroke="none" clip-path="url(#left-eye-aperture)">
+            <ellipse cx="337" cy="240.2" rx="37" ry="54.2" fill="url(#eye-rim)"/>
+            <ellipse cx="337" cy="236" rx="33" ry="50" fill="url(#pupil)"/>
+            <path d="M 327.3 188.5 C 320.8 197.6 317 213.8 317 226.2 C 317 247.9 321.3 265.5 331.9 278.4 C 315.8 267.7 305.3 247.2 305.3 224.8 C 305.3 213.5 317.6 190.9 327.3 188.5 Z" opacity=".25" fill="#092440"/>
+            <path d="M 372.45 249.5 C 369.6 273.5 356 291.6 342 291.6 C 335.5 291.6 330 288.5 325.4 284 C 330.5 286.8 336 288 342 288 C 358.5 288 368.6 259 372.45 249.5 Z" fill="#ffe092"/>
+            <ellipse cx="339" cy="205.2" rx="10.3" ry="13" transform="rotate(-13 339 205.2)" fill="#fff"/>
+            <ellipse cx="359" cy="242.7" rx="5.2" ry="5.7" transform="rotate(-24.75 359 242.7)" fill="#fff"/>
+          </g>
+          <path d="M 334.85 164.98 C 368.83 164.98 392.22 198.58 392.22 239.3 C 392.22 262 380.5 284.45 350 284.45 C 340 284.45 330 284.45 320 284.45 C 309 284.45 304.5 288.38 296.92 288.38 C 289.69 288.38 281.73 264.13 281.73 229.61 C 281.73 193.7 302.75 164.98 334.85 164.98 Z" fill="none" stroke="#03142c" stroke-width="4.75"/>
+        </g>
+        <g id="right-eye">
+          <path d="M 665.15 164.98 C 631.17 164.98 607.78 198.58 607.78 239.3 C 607.78 262 619.5 284.45 650 284.45 C 660 284.45 670 284.45 680 284.45 C 691 284.45 695.5 288.38 703.08 288.38 C 710.31 288.38 718.27 264.13 718.27 229.61 C 718.27 193.7 697.25 164.98 665.15 164.98 Z" fill="url(#eye-sclera)" stroke="none"/>
+          <g stroke="none" clip-path="url(#right-eye-aperture)">
+            <ellipse cx="337" cy="240.2" rx="37" ry="54.2" fill="url(#eye-rim)" transform="matrix(-1 0 0 1 1000 0)"/>
+            <ellipse cx="337" cy="236" rx="33" ry="50" fill="url(#pupil)" transform="matrix(-1 0 0 1 1000 0)"/>
+            <path d="M 672.7 188.5 C 679.2 197.6 683 213.8 683 226.2 C 683 247.9 678.7 265.5 668.1 278.4 C 684.2 267.7 694.7 247.2 694.7 224.8 C 694.7 213.5 682.4 190.9 672.7 188.5 Z" opacity=".25" fill="#092440"/>
+            <path d="M 627.55 249.5 C 630.4 273.5 644 291.6 658 291.6 C 664.5 291.6 670 288.5 674.6 284 C 669.5 286.8 664 288 658 288 C 641.5 288 631.4 259 627.55 249.5 Z" fill="#ffe092"/>
+            <ellipse cx="661" cy="205.2" rx="10.3" ry="13" transform="rotate(13 661 205.2)" fill="#fff"/>
+            <ellipse cx="641" cy="242.7" rx="5.2" ry="5.7" transform="rotate(24.75 641 242.7)" fill="#fff"/>
+          </g>
+          <path d="M 665.15 164.98 C 631.17 164.98 607.78 198.58 607.78 239.3 C 607.78 262 619.5 284.45 650 284.45 C 660 284.45 670 284.45 680 284.45 C 691 284.45 695.5 288.38 703.08 288.38 C 710.31 288.38 718.27 264.13 718.27 229.61 C 718.27 193.7 697.25 164.98 665.15 164.98 Z" fill="none" stroke="#03142c" stroke-width="4.75"/>
+        </g>
+      </g>
+      <g id="expression" fill="none">
+        <g id="nose" fill="url(#nose-dimple)" stroke="none">
+          <ellipse cx="456.5" cy="316" rx="8.55" ry="6.75"/>
+          <ellipse cx="543.5" cy="316" rx="8.55" ry="6.75"/>
+        </g>
+        <path id="profile-smile" d="M 335 390 C 355.98 405.17 379.23 413.69 406.44 413.69 C 441.59 413.69 455.34 401.75 500 401.75 C 544.66 401.75 558.41 413.69 593.56 413.69 C 620.77 413.69 644.02 405.17 665 390" fill="none" stroke="#03142c" stroke-linecap="round" stroke-width="8"/>
+      </g>
+      <g stroke="none" clip-path="url(#head-clip)">
+        <g opacity=".265" fill="none" stroke="#1f4a1c" transform="translate(5 11)">
+          <use stroke-opacity=".083" stroke-width="47" href="#frame-rings"/>
+          <use stroke-opacity=".091" stroke-width="39.1" href="#frame-rings"/>
+          <use stroke-opacity=".1" stroke-width="34.6" href="#frame-rings"/>
+          <use stroke-opacity=".111" stroke-width="31.1" href="#frame-rings"/>
+          <use stroke-opacity=".125" stroke-width="28.1" href="#frame-rings"/>
+          <use stroke-opacity=".143" stroke-width="25.3" href="#frame-rings"/>
+          <use stroke-opacity=".167" stroke-width="22.7" href="#frame-rings"/>
+          <use stroke-opacity=".2" stroke-width="20.1" href="#frame-rings"/>
+          <use stroke-opacity=".25" stroke-width="17.4" href="#frame-rings"/>
+          <use stroke-opacity=".333" stroke-width="14.5" href="#frame-rings"/>
+          <use stroke-opacity=".5" stroke-width="11.1" href="#frame-rings"/>
+          <use stroke-width="6.3" href="#frame-rings"/>
+        </g>
+        <g opacity=".224" fill="none" stroke="#1f4a1c" transform="translate(5 11)">
+          <use stroke-opacity=".083" stroke-width="42.1" href="#bridge"/>
+          <use stroke-opacity=".091" stroke-width="34.5" href="#bridge"/>
+          <use stroke-opacity=".1" stroke-width="30.1" href="#bridge"/>
+          <use stroke-opacity=".111" stroke-width="26.9" href="#bridge"/>
+          <use stroke-opacity=".125" stroke-width="24.1" href="#bridge"/>
+          <use stroke-opacity=".143" stroke-width="21.5" href="#bridge"/>
+          <use stroke-opacity=".167" stroke-width="19.2" href="#bridge"/>
+          <use stroke-opacity=".2" stroke-width="16.8" href="#bridge"/>
+          <use stroke-opacity=".25" stroke-width="14.5" href="#bridge"/>
+          <use stroke-opacity=".333" stroke-width="11.9" href="#bridge"/>
+          <use stroke-opacity=".5" stroke-width="9" href="#bridge"/>
+          <use stroke-width="5.1" href="#bridge"/>
+        </g>
+      </g>
+      <g stroke="none" clip-path="url(#head-clip)" mask="url(#smile-mask)">
+        <rect x="200" y="380" width="600" height="160" fill="url(#glow)"/>
+      </g>
+      <g stroke="none" clip-path="url(#head-clip)">
+        <use href="#screen-glow"/>
+      </g>
+      <path d="M250 625c-12 25-2 65 48 127" fill="none" stroke="#03142c" stroke-linecap="round" stroke-width="6"/>
+      <path d="M750 625c12 25 2 65-48 127" fill="none" stroke="#03142c" stroke-linecap="round" stroke-width="6"/>
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z" fill="none" stroke="#03142c"/>
+    </g>
+    <g id="glasses" transform="translate(0 2)">
+      <g stroke="none" clip-path="url(#lens-l)">
+        <path d="m260 242 82-82h22L260 264Z" opacity=".55" fill="#fff"/>
+        <path d="m260 284 124-124h10L260 294Z" opacity=".4" fill="#fff"/>
+      </g>
+      <g stroke="none" clip-path="url(#lens-r)">
+        <path d="m586 240 80-80h22L586 262Z" opacity=".55" fill="#fff"/>
+        <path d="m586 282 122-122h10L586 292Z" opacity=".4" fill="#fff"/>
+      </g>
+      <path d="M426 246c36-14 112-14 148 0" fill="none" stroke-width="26"/>
+      <path d="M426 246c36-14 112-14 148 0" fill="none" stroke="#202737" stroke-width="15"/>
+      <path d="M426 246c36-14 112-14 148 0" transform="translate(0 -3)" fill="none" stroke="#7d8aa1" stroke-width="3.5"/>
+      <path d="M290 136h94q46 0 46 46v92q0 46-46 46h-94q-46 0-46-46v-92q0-46 46-46m6 24h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30" fill="url(#frame)" fill-rule="evenodd" stroke="none"/>
+      <g fill="none" clip-path="url(#frame-l)">
+        <path d="M253 270c-5-94 21-125 81-125" stroke="#8a97ad" stroke-opacity=".9" stroke-width="5"/>
+        <path d="M421 196c5 94-31 115-117 116" stroke="#000" stroke-opacity=".35" stroke-width="8"/>
+      </g>
+      <path d="M290 136h94q46 0 46 46v92q0 46-46 46h-94q-46 0-46-46v-92q0-46 46-46Z" fill="none"/>
+      <path d="M296 160h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30Z" fill="none" stroke-width="4.75"/>
+      <path d="M616 136h94q46 0 46 46v92q0 46-46 46h-94q-46 0-46-46v-92q0-46 46-46m6 24h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30" fill="url(#frame)" fill-rule="evenodd" stroke="none"/>
+      <g fill="none" clip-path="url(#frame-r)">
+        <path d="M579 270c-5-94 21-125 81-125" stroke="#8a97ad" stroke-opacity=".9" stroke-width="5"/>
+        <path d="M747 196c5 94-31 115-117 116" stroke="#000" stroke-opacity=".35" stroke-width="8"/>
+      </g>
+      <path d="M616 136h94q46 0 46 46v92q0 46-46 46h-94q-46 0-46-46v-92q0-46 46-46Z" fill="none"/>
+      <path d="M622 160h82q30 0 30 30v82q0 30-30 30h-82q-30 0-30-30v-82q0-30 30-30Z" fill="none" stroke-width="4.75"/>
+      <circle cx="257" cy="170" r="4.5" fill="#cfd8e3" stroke="none"/>
+      <circle cx="743" cy="170" r="4.5" fill="#9aa6b6" stroke="none"/>
+    </g>
+    <path d="M 280 762 L 720 762 Q 730 762 737.1 769.1 L 744.9 776.9 Q 752 784 744.3 790.4 Q 740 794 730 794 L 270 794 Q 260 794 255.7 790.4 Q 248 784 255.1 776.9 L 262.9 769.1 Q 270 762 280 762 Z" fill="url(#base)"/>
+    <path d="M262 786h476" opacity=".55" fill="none" stroke="#5d6976" stroke-width="4.75"/>
+    <path d="M 336 496 L 328.5 499 L 316 515 L 319 517 L 331 506 Z M 664 496 L 671.5 499 L 684 515 L 681 517 L 669 506 Z" fill="#03142c" stroke="none"/>
+    <path d="M 342 506 L 658 506 Q 681.96 506 684.9 529.8 L 711.1 742.2 Q 714.04 766 690 766 L 310 766 Q 285.96 766 288.9 742.2 L 315.1 529.8 Q 318.04 506 342 506 Z" fill="url(#lid)"/>
+    <g stroke="none" clip-path="url(#lid-clip)">
+      <path d="M664 500h36l30 280h-54c14-80 4-180-12-280" opacity=".45" fill="#7d8b9a"/>
+      <path d="M270 742h460v38H270Z" opacity=".35" fill="#7d8b9a"/>
+      <path d="M320 516h340c-60 4-312 4-328 24-12 60-24 140-30 196-2-56 6-156 18-220" opacity=".85" fill="#f7fafc"/>
+    </g>
+    <path d="M 342 506 L 658 506 Q 681.96 506 684.9 529.8 L 711.1 742.2 Q 714.04 766 690 766 L 310 766 Q 285.96 766 288.9 742.2 L 315.1 529.8 Q 318.04 506 342 506 Z" fill="none"/>
+    <rect x="340" y="760" width="320" height="12" rx="6" fill="#55616e" stroke-width="4.75"/>
+    <g>
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z" transform="translate(378 580) scale(0.13) translate(-508 -330)" fill="#f4f7fa" stroke="#03142c" stroke-width="36.5385"/>
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z" transform="translate(378 580) scale(.104) translate(-508 -330)" fill="#68b94d" stroke="none"/>
+      <g transform="translate(378 580) scale(0.13) translate(-508 -330)" stroke="none">
+        <ellipse cx="347" cy="232" rx="44" ry="50" fill="#f4f7fa"/>
+        <ellipse cx="653" cy="234" rx="44" ry="50" fill="#f4f7fa"/>
+        <ellipse cx="352" cy="238" rx="26" ry="34" fill="#03142c"/>
+        <ellipse cx="648" cy="240" rx="26" ry="34" fill="#03142c"/>
+      </g>
+      <path d="M335 380c85 50 245 50 330-2" transform="translate(378 580) scale(0.13) translate(-508 -330)" fill="none" stroke="#03142c" stroke-linecap="round" stroke-width="26.1538"/>
+    </g>
+    <g transform="translate(524 650) rotate(-8)">
+      <path d="M71 41 0 82l-71-41v-82L0-82l71 41Z" fill="#fff" stroke="#03142c" stroke-linejoin="round" stroke-width="4.75"/>
+      <path d="M61.5 35.5 0 71l-61.5-35.5v-71L0-71l61.5 35.5Z" fill="#e6f8de" stroke="none"/>
+      <path d="M-61.5-35.5 0-71l61.5 35.5V0h-123Z" fill="#f6fdf2" stroke="none"/>
+      <g fill="none" stroke="#03142c" stroke-linecap="round" stroke-linejoin="round" stroke-width="20.5">
+        <path d="M-28-20-50 0l22 20"/>
+        <path d="M7-24-7 24"/>
+        <path d="M28-20 50 0 28 20"/>
+      </g>
+      <g fill="none" stroke="#4fcf3a" stroke-linecap="round" stroke-linejoin="round" stroke-width="11">
+        <path d="M-28-20-50 0l22 20"/>
+        <path d="M7-24-7 24"/>
+        <path d="M28-20 50 0 28 20"/>
+      </g>
+    </g>
+    <path d="M 330.2 507 C 331.2 498.6 338.4 492 352 492 H 648 C 661.6 492 668.8 498.6 669.8 507Z" fill="url(#lidtop)" stroke="none"/>
+    <g stroke="none" clip-path="url(#lidtop-clip)">
+      <rect x="330" y="492" width="340" height="5" opacity=".8" fill="#bff8ff"/>
+      <ellipse cx="382" cy="500" rx="67.2" ry="16.3" fill="url(#duck-shade)"/>
+      <ellipse cx="404" cy="501" rx="18" ry="4" opacity=".6" fill="#0d1a2a"/>
+    </g>
+    <path d="M 330.2 507 C 331.2 498.6 338.4 492 352 492 H 648 C 661.6 492 668.8 498.6 669.8 507" fill="none"/>
+    <path d="M334 506.6h332" fill="none" stroke-width="4.75"/>
+    <g id="rubber-duck" transform="translate(373 504) scale(.48)" stroke-width="12.5">
+      <path d="M -72 -81.8 C -94.05 -73.32 -107.34 -58.04 -107.34 -38.48 C -107.34 -28.35 -103.42 -14.21 -92.58 -9.65 C -72.87 -1.36 -37.82 2 1 2 C 40.18 2 74.97 -1.8 95.47 -9.89 C 111.75 -16.31 131.13 -40.45 131.13 -67.28 C 131.13 -71.9 127.4 -75.7 123.2 -75.7 C 114.1 -75.7 113.1 -63.7 91.3 -63.7 C 60.4 -63.7 50 -75.33 -20 -85.5 L -45 -110 Z" fill="url(#duck)"/>
+      <g stroke="none" clip-path="url(#duck-body-clip)">
+        <path d="M-110-24C-60-6 60-4 110-30c20-20 30-40 40-60l10 110h-280Z" opacity=".55" fill="#e8961a"/>
+        <path d="M-96-52c4-16 16-26 32-30-14 10-24 20-32 30" opacity=".9" fill="#fffbd0"/>
+        <path d="M76-60c16 3 28-1 38-8-4 8-16 13-30 13Z" opacity=".6" fill="#fffbd0"/>
+      </g>
+      <path d="M -72 -81.8 C -94.05 -73.32 -107.34 -58.04 -107.34 -38.48 C -107.34 -28.35 -103.42 -14.21 -92.58 -9.65 C -72.87 -1.36 -37.82 2 1 2 C 40.18 2 74.97 -1.8 95.47 -9.89 C 111.75 -16.31 131.13 -40.45 131.13 -67.28 C 131.13 -71.9 127.4 -75.7 123.2 -75.7 C 114.1 -75.7 113.1 -63.7 91.3 -63.7 C 60.4 -63.7 50 -75.33 -20 -85.5 L -45 -110 Z" fill="none"/>
+      <path d="M 14 -60 C 36 -78 84 -76 106 -54 C 94 -30 57.56 -20.76 28 -32 C 13.76 -37.41 8 -50 14 -60 Z" fill="#ffc92e" stroke-width="9.896"/>
+      <g stroke="none">
+        <path d="M22-56c20-14 58-14 76 2-24-10-52-10-76-2" opacity=".9" fill="#fff3a0"/>
+        <path d="M102-50C92-32 60-26 32-34c28 4 54-2 70-16" opacity=".55" fill="#d9851a"/>
+      </g>
+      <path d="M 14 -60 C 36 -78 84 -76 106 -54 C 94 -30 57.56 -20.76 28 -32 C 13.76 -37.41 8 -50 14 -60 Z" fill="none" stroke-width="9.896"/>
+      <path d="M-86-118c-20-10-50-4-60 16 10 18 40 24 64 12Z" fill="url(#beak)"/>
+      <path d="M-144-102c18 2 38 2 58-1" fill="none" stroke-width="9.896"/>
+      <path d="M-100-111.5c-10-3-20-2-27 2" opacity=".9" fill="none" stroke="#ffd7a0" stroke-width="4"/>
+      <circle cx="-40" cy="-104" r="53" fill="url(#duck)"/>
+      <g stroke="none" clip-path="url(#duck-head-clip)">
+        <path d="M0-142c20 22 20 54-2 78-26 16-56 14-76 0 40 6 70-18 78-78" opacity=".5" fill="#e8961a"/>
+        <ellipse cx="-60" cy="-134" rx="17" ry="10.5" transform="rotate(-35 -60 -134)" fill="#fffbd0"/>
+      </g>
+      <circle cx="-40" cy="-104" r="53" fill="none"/>
+      <ellipse cx="-26" cy="-88" rx="14" ry="8.5" opacity=".45" fill="#ff8a5c" stroke="none"/>
+      <ellipse cx="-48" cy="-114" rx="9" ry="11.5" fill="#03142c" stroke="none"/>
+      <circle cx="-51" cy="-118" r="3.4" fill="#fcfdfe" stroke="none"/>
+    </g>
+  </g>
+</svg>

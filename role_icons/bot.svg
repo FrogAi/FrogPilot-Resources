@@ -1,0 +1,515 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="132 17 736 736" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">FrogBot</title>
+  <desc id="icon-desc">
+    FrogPilot (driver-assistance software for cars) Discord role icon: FrogBot, the friendly AI help assistant, a smiling green support frog wearing a headset with round metal ear modules lit soft blue and a boom microphone, with a riveted metal head plate and short antenna, on a riveted silver robot body with a glowing blue chest core.
+  </desc>
+  <defs>
+    <linearGradient id="pupil" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#001222"/>
+      <stop offset=".57" stop-color="#001329"/>
+      <stop offset="1" stop-color="#000c1d"/>
+    </linearGradient>
+    <linearGradient id="eye-rim" x1="0" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#fff0a8"/>
+      <stop offset=".56" stop-color="#f9c24d"/>
+      <stop offset="1" stop-color="#ffcf62"/>
+    </linearGradient>
+    <linearGradient id="eye-sclera" x1="0" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#dde2e4"/>
+      <stop offset=".4" stop-color="#fcfdfe"/>
+      <stop offset="1" stop-color="#f0f3f4"/>
+    </linearGradient>
+    <linearGradient id="lip-shadow" x1="489" y1="442" x2="489" y2="458" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#729d47" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#729d47" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#729d47" stop-opacity=".15"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="0" cy="0" r="1" gradientTransform="translate(500 279) scale(573 470)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#75c25a"/>
+      <stop offset=".42" stop-color="#66b84c"/>
+      <stop offset=".74" stop-color="#59a641"/>
+      <stop offset="1" stop-color="#43832e"/>
+    </radialGradient>
+    <radialGradient id="nose-dimple">
+      <stop stop-color="#427b32"/>
+      <stop offset=".55" stop-color="#4b8936"/>
+      <stop offset=".85" stop-color="#5a9c40"/>
+      <stop offset="1" stop-color="#6bb24b"/>
+    </radialGradient>
+    <radialGradient id="cheek-light">
+      <stop stop-color="#a2d16f" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#a2d16f" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#a2d16f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="muzzle" cx="500" cy="425" r="283" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aacf80"/>
+      <stop offset=".5" stop-color="#a2ca73"/>
+      <stop offset="1" stop-color="#8abb61"/>
+    </radialGradient>
+    <path id="arm-left" d="M 231 690 L 231 900 L 293 900 C 292 790 292 730 296 690 Z"/>
+    <path id="arm-right" d="M 769 690 L 769 900 L 707 900 C 708 790 708 730 704 690 Z"/>
+    <path id="chest-left" d="M 488 562.7 C 433 559.4 377 548.1 330 531.2 C 318 590 300 648 300 690 C 300 712 301.5 734 304 754 C 305.5 766 316 772 330 772 L 488 772 Z"/>
+    <path id="chest-right" d="M 512 562.7 C 567 559.4 623 548.1 670 531.2 C 682 590 700 648 700 690 C 700 712 698.5 734 696 754 C 694.5 766 684 772 670 772 L 512 772 Z"/>
+    <path id="shoulder-left-low" d="M 237.9 656 C 263.6 668 289.3 674 315 674 C 312.4 687.6 310 702.2 307.7 718 C 281.7 727 253 737 231 728 C 231 718.7 231 709.3 231 700 C 231 683.89 233.8 669.8 237.9 656 Z"/>
+    <path id="shoulder-left-mid" d="M 263.2 600 C 284 614.7 304.8 623.3 325.5 626 C 321.1 643.9 316.8 663.6 312.8 686 C 286.8 686 260.8 680 234.8 668 C 237.9 653.5 242.85 639.78 250 625 C 254.07 616.59 258.6 608.2 263.2 600 Z"/>
+    <path id="shoulder-left-top" d="M 295.4 548.0 C 311.6 556.0 327.8 560.0 344.1 560.0 C 337.0 583.5 329.4 609.0 322.2 640.0 C 300.3 636.7 278.5 627.3 256.6 612.0 C 268.9 588.9 283.4 566.7 295.4 548.0 Z"/>
+    <path id="shoulder-right-low" d="M 762.1 656 C 736.4 668 710.7 674 685 674 C 687.6 687.6 690 702.2 692.3 718 C 718.3 727 747 737 769 728 C 769 718.7 769 709.3 769 700 C 769 683.89 766.2 669.8 762.1 656 Z"/>
+    <path id="shoulder-right-mid" d="M 736.8 600 C 716 614.7 695.2 623.3 674.5 626 C 678.9 643.9 683.2 663.6 687.2 686 C 713.2 686 739.2 680 765.2 668 C 762.1 653.5 757.15 639.78 750 625 C 745.93 616.59 741.4 608.2 736.8 600 Z"/>
+    <path id="shoulder-right-top" d="M 704.6 548.0 C 688.4 556.0 672.2 560.0 655.9 560.0 C 663.0 583.5 670.6 609.0 677.8 640.0 C 699.7 636.7 721.5 627.3 743.4 612.0 C 731.1 588.9 716.6 566.7 704.6 548.0 Z"/>
+    <path id="gorget-plate" d="M 324.5 505.9 C 331.4 508.7 341.4 512.8 350 515.6 C 362 519.5 375 523.4 390 526.7 C 405 530 421.71 533.35 440 535.6 C 458.31 537.85 480 539.8 500 540.1 C 520 540.4 541.7 539.15 560 537.5 C 578.3 535.85 595 532.8 610 530 C 625 527.2 637.99 523.98 650 520.9 C 661 518.08 674.2 514 680.4 512.1 C 686.2 519.6 691.79 527.61 697 536 C 703.59 546.61 711.7 558.8 719.9 572 C 705.9 572.3 665.7 569.6 650 570 C 634.3 570.4 624.99 573.75 610 576 C 594.99 578.25 578.3 581.85 560 583.5 C 541.7 585.15 520 586.4 500 586.1 C 480 585.8 458.31 583.85 440 581.6 C 421.71 579.35 405 575.5 390 572.7 C 375 569.9 365.7 566.3 350 564.7 C 334.3 563.1 299.1 563.8 285.1 564 C 291.6 553.9 297.71 544.41 303 536 C 309.72 525.31 317 515.1 324.5 505.9 Z"/>
+    <path id="reactor-ring" d="M 432 672 A 68 68 0 1 0 568 672 A 68 68 0 1 0 432 672 Z"/>
+    <path id="forehead-shape" d="M 428 196 C 470 184 530 184 574 194 L 566 252 C 540 262 460 262 436 252 Z"/>
+    <path id="ear-left-disc" d="M 160 352 A 56 56 0 1 0 272 352 A 56 56 0 1 0 160 352 Z"/>
+    <path id="ear-right-disc" d="M 738 352 A 56 56 0 1 0 850 352 A 56 56 0 1 0 738 352 Z"/>
+    <path id="light-chest-left" d="M 450 704 L 400 704 L 384 690 L 336 690"/>
+    <path id="light-chest-right" d="M 550 704 L 600 704 L 616 690 L 664 690"/>
+    <path id="light-hem-left" d="M 420 738 L 340 738"/>
+    <path id="light-hem-right" d="M 580 738 L 660 738"/>
+    <path id="light-shoulder-left" d="M 261.1 640.8 L 293.3 650.5"/>
+    <path id="light-shoulder-right" d="M 738.9 640.8 L 706.7 650.5"/>
+    <path id="light-gorget-left" d="M 352.0 539.2 C 358.3 541.0 375.3 546.5 390.0 549.7 C 404.7 552.9 431.7 557.1 440.0 558.6"/>
+    <path id="light-gorget-right" d="M 560.0 560.5 C 568.3 559.3 595.3 555.7 610.0 553.0 C 624.7 550.3 641.7 545.8 648.0 544.4"/>
+    <clipPath id="head-clip">
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z"/>
+    </clipPath>
+    <linearGradient id="jaw-shade" x1="213" y1="0" x2="787" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#488436" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#407b30" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#488436" stop-opacity=".45"/>
+    </linearGradient>
+    <clipPath id="body-clip">
+      <path d="M 352 476 C 336 491 318 512 303 536 C 288 560 265.94 591.97 250 625 C 237.95 649.98 231 671.98 231 700 L 231 750 L 769 750 L 769 700 C 769 671.98 762.05 649.98 750 625 C 734.06 591.97 712 560 697 536 C 682 512 664 491 648 476 L 352 476 Z"/>
+    </clipPath>
+    <clipPath id="pc10">
+      <use href="#arm-left"/>
+    </clipPath>
+    <clipPath id="pc11">
+      <use href="#arm-right"/>
+    </clipPath>
+    <clipPath id="pc12">
+      <use href="#chest-left"/>
+    </clipPath>
+    <clipPath id="pc13">
+      <use href="#chest-right"/>
+    </clipPath>
+    <clipPath id="sh-l3">
+      <use href="#shoulder-left-low"/>
+    </clipPath>
+    <clipPath id="sh-l2">
+      <use href="#shoulder-left-mid"/>
+    </clipPath>
+    <clipPath id="sh-l1">
+      <use href="#shoulder-left-top"/>
+    </clipPath>
+    <clipPath id="sh-r3">
+      <use href="#shoulder-right-low"/>
+    </clipPath>
+    <clipPath id="sh-r2">
+      <use href="#shoulder-right-mid"/>
+    </clipPath>
+    <clipPath id="sh-r1">
+      <use href="#shoulder-right-top"/>
+    </clipPath>
+    <clipPath id="pc17">
+      <use href="#gorget-plate"/>
+    </clipPath>
+    <clipPath id="pc7">
+      <use href="#reactor-ring"/>
+    </clipPath>
+    <clipPath id="core-clip">
+      <circle cx="500" cy="672" r="46"/>
+    </clipPath>
+    <linearGradient id="metal" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#d7e0ea"/>
+      <stop offset=".42" stop-color="#9eacbe"/>
+      <stop offset="1" stop-color="#5f6f85"/>
+    </linearGradient>
+    <linearGradient id="metal-mid" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#aab7c7"/>
+      <stop offset=".5" stop-color="#7c8ba0"/>
+      <stop offset="1" stop-color="#4c5a6f"/>
+    </linearGradient>
+    <linearGradient id="gun" x1="0" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#3b4658"/>
+      <stop offset="1" stop-color="#1a212d"/>
+    </linearGradient>
+    <linearGradient id="bev" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".3" stop-color="#e6edf4"/>
+      <stop offset=".52" stop-color="#9aa8ba" stop-opacity="0"/>
+      <stop offset=".72" stop-color="#4a586c" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#26303f"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5fe6ff" stop-opacity="0"/>
+      <stop offset=".72" stop-color="#5fe6ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7ff0ff" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="cyan-line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7af2ff"/>
+      <stop offset="1" stop-color="#1fc4ee"/>
+    </linearGradient>
+    <radialGradient id="rivet" cx=".35" cy=".32" r=".75">
+      <stop offset="0" stop-color="#f4f8fb"/>
+      <stop offset=".5" stop-color="#9aa8ba"/>
+      <stop offset="1" stop-color="#3d495b"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".42" cy=".4" r=".62">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".28" stop-color="#d9fdff"/>
+      <stop offset=".6" stop-color="#4fe6ff"/>
+      <stop offset="1" stop-color="#0d9fd4"/>
+    </radialGradient>
+    <radialGradient id="light" cx=".4" cy=".36" r=".7">
+      <stop offset="0" stop-color="#f2feff"/>
+      <stop offset=".45" stop-color="#7ff0ff"/>
+      <stop offset="1" stop-color="#1fb6e6"/>
+    </radialGradient>
+    <clipPath id="left-eye-aperture">
+      <path d="M 334.85 164.98 C 368.83 164.98 392.22 198.58 392.22 239.3 C 392.22 262 380.5 284.45 350 284.45 C 340 284.45 330 284.45 320 284.45 C 309 284.45 304.5 288.38 296.92 288.38 C 289.69 288.38 281.73 264.13 281.73 229.61 C 281.73 193.7 302.75 164.98 334.85 164.98 Z"/>
+    </clipPath>
+    <clipPath id="right-eye-aperture">
+      <path d="M 665.15 164.98 C 631.17 164.98 607.78 198.58 607.78 239.3 C 607.78 262 619.5 284.45 650 284.45 C 660 284.45 670 284.45 680 284.45 C 691 284.45 695.5 288.38 703.08 288.38 C 710.31 288.38 718.27 264.13 718.27 229.61 C 718.27 193.7 697.25 164.98 665.15 164.98 Z"/>
+    </clipPath>
+    <clipPath id="cap-clip">
+      <use href="#forehead-shape"/>
+    </clipPath>
+    <clipPath id="ear-left-clip">
+      <use href="#ear-left-disc"/>
+    </clipPath>
+    <clipPath id="ear-right-clip">
+      <use href="#ear-right-disc"/>
+    </clipPath>
+  </defs>
+  <g stroke="#03142c" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <g id="body">
+      <g id="outfit-body" clip-path="url(#body-clip)">
+        <path d="M 352 476 C 336 491 318 512 303 536 C 288 560 265.94 591.97 250 625 C 237.95 649.98 231 671.98 231 700 L 231 900 L 769 900 L 769 700 C 769 671.98 762.05 649.98 750 625 C 734.06 591.97 712 560 697 536 C 682 512 664 491 648 476 L 352 476 Z" fill="url(#gun)" stroke="none"/>
+        <g>
+          <g id="arms">
+            <use fill="url(#gun)" stroke="none" href="#arm-left"/>
+            <g fill="none" clip-path="url(#pc10)">
+              <use stroke="#0b1320" stroke-opacity=".45" stroke-width="13" href="#arm-left"/>
+              <use stroke="url(#bev)" stroke-width="8" href="#arm-left"/>
+            </g>
+            <use fill="none" stroke-width="4.75" href="#arm-left"/>
+            <use fill="url(#gun)" stroke="none" href="#arm-right"/>
+            <g fill="none" clip-path="url(#pc11)">
+              <use stroke="#0b1320" stroke-opacity=".45" stroke-width="13" href="#arm-right"/>
+              <use stroke="url(#bev)" stroke-width="8" href="#arm-right"/>
+              <use stroke="url(#rim)" stroke-width="10" href="#arm-right"/>
+            </g>
+            <use fill="none" stroke-width="4.75" href="#arm-right"/>
+          </g>
+          <g id="chest">
+            <use fill="url(#metal)" stroke="none" href="#chest-left"/>
+            <g fill="none" clip-path="url(#pc12)">
+              <use stroke="#0b1320" stroke-opacity=".45" stroke-width="21" href="#chest-left"/>
+              <use stroke="url(#bev)" stroke-width="16" href="#chest-left"/>
+              <g fill="none">
+                <use stroke="#03142c" stroke-width="12" href="#light-chest-left"/>
+                <use stroke="#38d8fa" stroke-width="6" href="#light-chest-left"/>
+                <use stroke="#effeff" stroke-width="2.16" href="#light-chest-left"/>
+              </g>
+            </g>
+            <use fill="none" stroke-width="4.75" href="#chest-left"/>
+            <use fill="url(#metal)" stroke="none" href="#chest-right"/>
+            <g fill="none" clip-path="url(#pc13)">
+              <use stroke="#0b1320" stroke-opacity=".45" stroke-width="21" href="#chest-right"/>
+              <use stroke="url(#bev)" stroke-width="16" href="#chest-right"/>
+              <g fill="none">
+                <use stroke="#03142c" stroke-width="12" href="#light-chest-right"/>
+                <use stroke="#38d8fa" stroke-width="6" href="#light-chest-right"/>
+                <use stroke="#effeff" stroke-width="2.16" href="#light-chest-right"/>
+              </g>
+            </g>
+            <use fill="none" stroke-width="4.75" href="#chest-right"/>
+          </g>
+          <g fill="none" clip-path="url(#pc12)">
+            <g fill="none">
+              <use stroke="#03142c" stroke-width="12" href="#light-hem-left"/>
+              <use stroke="#38d8fa" stroke-width="6" href="#light-hem-left"/>
+              <use stroke="#effeff" stroke-width="2.16" href="#light-hem-left"/>
+            </g>
+            <circle cx="322" cy="738" r="4.5" fill="url(#rivet)" stroke-width="2.6"/>
+            <circle cx="320.6" cy="736.6" r="1.3" fill="#fff" stroke="none"/>
+            <circle cx="438" cy="738" r="4.5" fill="url(#rivet)" stroke-width="2.6"/>
+            <circle cx="436.6" cy="736.6" r="1.3" fill="#fff" stroke="none"/>
+          </g>
+          <g fill="none" clip-path="url(#pc13)">
+            <g fill="none">
+              <use stroke="#03142c" stroke-width="12" href="#light-hem-right"/>
+              <use stroke="#38d8fa" stroke-width="6" href="#light-hem-right"/>
+              <use stroke="#effeff" stroke-width="2.16" href="#light-hem-right"/>
+            </g>
+            <circle cx="678" cy="738" r="4.5" fill="url(#rivet)" stroke-width="2.6"/>
+            <circle cx="676.6" cy="736.6" r="1.3" fill="#fff" stroke="none"/>
+            <circle cx="562" cy="738" r="4.5" fill="url(#rivet)" stroke-width="2.6"/>
+            <circle cx="560.6" cy="736.6" r="1.3" fill="#fff" stroke="none"/>
+          </g>
+        </g>
+        <g id="pauldrons">
+          <use fill="url(#metal-mid)" stroke="none" href="#shoulder-left-low"/>
+          <g fill="none" clip-path="url(#sh-l3)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="17" href="#shoulder-left-low"/>
+            <use stroke="url(#bev)" stroke-width="12" href="#shoulder-left-low"/>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#shoulder-left-low"/>
+          <path d="M 237.9 656 C 233.8 669.8 231 683.89 231 700 C 231 709.3 231 718.7 231 728" fill="none" stroke-width="6"/>
+          <circle cx="254.5" cy="711.6" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="253.2" cy="710.1" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="290.6" cy="707.9" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="289.3" cy="706.4" r="1.4" fill="#fff" stroke="none"/>
+          <use fill="url(#metal)" stroke="none" href="#shoulder-left-mid"/>
+          <g fill="none" clip-path="url(#sh-l2)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="17" href="#shoulder-left-mid"/>
+            <use stroke="url(#bev)" stroke-width="12" href="#shoulder-left-mid"/>
+            <g fill="none">
+              <use stroke="#03142c" stroke-width="12" href="#light-shoulder-left"/>
+              <use stroke="#38d8fa" stroke-width="6" href="#light-shoulder-left"/>
+              <use stroke="#effeff" stroke-width="2.16" href="#light-shoulder-left"/>
+            </g>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#shoulder-left-mid"/>
+          <path d="M 263.2 600 C 258.6 608.2 254.07 616.59 250 625 C 242.85 639.78 237.9 653.5 234.8 668" fill="none" stroke-width="6"/>
+          <circle cx="296.6" cy="669.4" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="295.2" cy="668" r="1.4" fill="#fff" stroke="none"/>
+          <use fill="url(#metal)" stroke="none" href="#shoulder-left-top"/>
+          <g fill="none" clip-path="url(#sh-l1)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="17" href="#shoulder-left-top"/>
+            <use stroke="url(#bev)" stroke-width="12" href="#shoulder-left-top"/>
+            <path d="M 290.2 572.8 C 281.9 586.0 273.5 599.6 265.6 614.3 C 283.2 604.9 291.2 591.9 290.2 572.8 Z" opacity=".85" fill="#fff" stroke="none"/>
+            <ellipse cx="298" cy="602" rx="22" ry="8" transform="rotate(-58 298 602)" opacity=".35" fill="#fff" stroke="none"/>
+            <circle cx="292" cy="584" r="4" opacity=".9" fill="#fff" stroke="none"/>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#shoulder-left-top"/>
+          <path d="M 295.4 548.0 C 283.4 566.7 268.9 588.9 256.6 612.0" fill="none" stroke-width="6"/>
+          <circle cx="312.2" cy="609.3" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="310.8" cy="607.8" r="1.4" fill="#fff" stroke="none"/>
+          <use fill="url(#metal-mid)" stroke="none" href="#shoulder-right-low"/>
+          <g fill="none" clip-path="url(#sh-r3)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="17" href="#shoulder-right-low"/>
+            <use stroke="url(#bev)" stroke-width="12" href="#shoulder-right-low"/>
+            <use stroke="url(#rim)" stroke-width="12" href="#shoulder-right-low"/>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#shoulder-right-low"/>
+          <path d="M 762.1 656 C 766.2 669.8 769 683.89 769 700 C 769 709.3 769 718.7 769 728" fill="none" stroke-width="6"/>
+          <circle cx="745.5" cy="711.6" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="744.1" cy="710.1" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="709.4" cy="707.9" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="708" cy="706.4" r="1.4" fill="#fff" stroke="none"/>
+          <use fill="url(#metal)" stroke="none" href="#shoulder-right-mid"/>
+          <g fill="none" clip-path="url(#sh-r2)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="17" href="#shoulder-right-mid"/>
+            <use stroke="url(#bev)" stroke-width="12" href="#shoulder-right-mid"/>
+            <use stroke="url(#rim)" stroke-width="12" href="#shoulder-right-mid"/>
+            <g fill="none">
+              <use stroke="#03142c" stroke-width="12" href="#light-shoulder-right"/>
+              <use stroke="#38d8fa" stroke-width="6" href="#light-shoulder-right"/>
+              <use stroke="#effeff" stroke-width="2.16" href="#light-shoulder-right"/>
+            </g>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#shoulder-right-mid"/>
+          <path d="M 736.8 600 C 741.4 608.2 745.93 616.59 750 625 C 757.15 639.78 762.1 653.5 765.2 668" fill="none" stroke-width="6"/>
+          <circle cx="703.4" cy="669.4" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="702" cy="668" r="1.4" fill="#fff" stroke="none"/>
+          <use fill="url(#metal)" stroke="none" href="#shoulder-right-top"/>
+          <g fill="none" clip-path="url(#sh-r1)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="17" href="#shoulder-right-top"/>
+            <use stroke="url(#bev)" stroke-width="12" href="#shoulder-right-top"/>
+            <use stroke="url(#rim)" stroke-width="12" href="#shoulder-right-top"/>
+            <path d="M 666.0 565.7 C 671.1 582.8 676.5 601.3 681.7 622.1 C 684.3 599.4 678.8 580.5 666.0 565.7 Z" opacity=".8" fill="#fff" stroke="none"/>
+            <ellipse cx="702" cy="608" rx="18" ry="7" transform="rotate(58 702 608)" opacity=".3" fill="#fff" stroke="none"/>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#shoulder-right-top"/>
+          <path d="M 704.6 548.0 C 716.6 566.7 731.1 588.9 743.4 612.0" fill="none" stroke-width="6"/>
+          <circle cx="687.8" cy="609.3" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="686.4" cy="607.8" r="1.4" fill="#fff" stroke="none"/>
+        </g>
+        <g id="gorget">
+          <use fill="url(#metal)" stroke="none" href="#gorget-plate"/>
+          <g fill="none" clip-path="url(#pc17)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="19" href="#gorget-plate"/>
+            <use stroke="url(#bev)" stroke-width="14" href="#gorget-plate"/>
+            <use stroke="url(#rim)" stroke-width="12" href="#gorget-plate"/>
+            <g fill="none">
+              <use stroke="#03142c" stroke-width="12" href="#light-gorget-left"/>
+              <use stroke="#38d8fa" stroke-width="6" href="#light-gorget-left"/>
+              <use stroke="#effeff" stroke-width="2.16" href="#light-gorget-left"/>
+            </g>
+            <g fill="none">
+              <use stroke="#03142c" stroke-width="12" href="#light-gorget-right"/>
+              <use stroke="#38d8fa" stroke-width="6" href="#light-gorget-right"/>
+              <use stroke="#effeff" stroke-width="2.16" href="#light-gorget-right"/>
+            </g>
+            <rect x="470" y="553.071" width="60" height="20" rx="10" fill="#141b26" stroke-width="3.5"/>
+            <rect x="478" y="559.071" width="44" height="8" rx="4" fill="url(#cyan-line)" stroke="none"/>
+            <rect x="485" y="561.071" width="30" height="2.6" rx="1.3" fill="#f2ffff" stroke="none"/>
+            <path d="M 350.0 515.6 C 356.7 517.4 375.0 523.4 390.0 526.7 C 405.0 530.0 431.7 534.1 440.0 535.6" transform="translate(0 7)" stroke="#fff" stroke-linecap="round" stroke-opacity=".8" stroke-width="3.5"/>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#gorget-plate"/>
+          <circle cx="334" cy="532.9" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="332.5" cy="531.3" r="1.5" fill="#fff" stroke="none"/>
+          <circle cx="666" cy="539.7" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="664.5" cy="538.1" r="1.5" fill="#fff" stroke="none"/>
+          <path d="M 324.5 505.9 C 317 515.1 309.72 525.31 303 536 C 297.71 544.41 291.6 553.9 285.1 564" fill="none" stroke-width="6"/>
+          <path d="M 680.4 512.1 C 686.2 519.6 691.79 527.61 697 536 C 703.59 546.61 711.7 558.8 719.9 572" fill="none" stroke-width="6"/>
+        </g>
+        <g id="reactor">
+          <use fill="url(#metal)" stroke="none" href="#reactor-ring"/>
+          <g fill="none" clip-path="url(#pc7)">
+            <use stroke="#0b1320" stroke-opacity=".45" stroke-width="19" href="#reactor-ring"/>
+            <use stroke="url(#bev)" stroke-width="14" href="#reactor-ring"/>
+          </g>
+          <use fill="none" stroke-width="4.75" href="#reactor-ring"/>
+          <circle cx="500" cy="615" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="498.6" cy="613.5" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="549.4" cy="643.5" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="548" cy="642" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="549.4" cy="700.5" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="548" cy="699" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="500" cy="729" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="498.6" cy="727.5" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="450.6" cy="700.5" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="449.3" cy="699" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="450.6" cy="643.5" r="4.6" fill="url(#rivet)" stroke-width="2.6"/>
+          <circle cx="449.3" cy="642" r="1.4" fill="#fff" stroke="none"/>
+          <circle cx="500" cy="672" r="46" fill="#0b1a26" stroke-width="4.75"/>
+          <g stroke="none" clip-path="url(#core-clip)">
+            <circle cx="500" cy="672" r="35" fill="url(#core)"/>
+            <path d="M 500 637 L 500 707 M 469.7 654.5 L 530.3 689.5 M 469.7 689.5 L 530.3 654.5" stroke="#0e86b8" stroke-opacity=".45" stroke-width="3"/>
+            <circle cx="500" cy="672" r="14" fill="#fff"/>
+            <ellipse cx="484" cy="653" rx="9" ry="5" transform="rotate(-38 484 653)" fill="#fff"/>
+          </g>
+          <circle cx="500" cy="672" r="35" fill="none" stroke="#0b5f86" stroke-opacity=".6" stroke-width="2.4"/>
+        </g>
+      </g>
+      <path d="M 352 476 C 336 491 318 512 303 536 C 288 560 265.94 591.97 250 625 C 237.95 649.98 231 671.98 231 700 L 231 750 L 769 750 L 769 700 C 769 671.98 762.05 649.98 750 625 C 734.06 591.97 712 560 697 536 C 682 512 664 491 648 476 L 352 476 Z" fill="none"/>
+    </g>
+    <g id="headset-band">
+      <path d="M 236 340 C 226 205 362 146 500 146 C 638 146 774 205 764 340" fill="none" stroke-width="36"/>
+      <path d="M 236 340 C 226 205 362 146 500 146 C 638 146 774 205 764 340" fill="none" stroke="#e3e8ee" stroke-width="24"/>
+      <path d="M 300 214 C 352 172 426 157 500 156" fill="none" stroke="#fff" stroke-width="5"/>
+    </g>
+    <g id="head">
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z" fill="url(#skin)" stroke="none"/>
+      <g stroke="none" clip-path="url(#head-clip)">
+        <path d="M 230 140 L 262 140 C 249 188 252 240 261.6 270 C 263.4 275.6 264.4 280.5 264.4 286 C 264.4 306 240 320 214 372 L 190 372 L 190 140 Z" opacity=".5" fill="#4f9637"/>
+        <path d="M 232 371 C 230.8 366.5 230.1 361.7 230.1 356.8 C 230.1 331 253 295.6 263.4 295.6 C 266.3 295.6 268.6 299.2 268.6 303.6 C 268.6 308.4 266.4 313.28 263 316 C 248 328 235 345 232 371 Z" fill="#8bc75f"/>
+        <path d="M 263 227 C 264.66 183.34 294.18 145.17 333.86 145.17 C 361.13 145.17 389.57 159.44 405 193 C 381.71 169.47 358.59 162.61 335.66 162.61 C 303.03 162.61 277.77 197.92 263 227 Z" fill="#afd86f"/>
+        <path d="M 408 201 C 423 222 428 246 421 270 C 425 245 419 222 408 201 Z" opacity=".55" fill="#518d37"/>
+        <ellipse cx="344" cy="352" rx="43" ry="27" opacity=".8" fill="url(#cheek-light)"/>
+        <g transform="matrix(-1 0 0 1 1000 0)">
+          <path d="M 230 140 L 262 140 C 249 188 252 240 261.6 270 C 263.4 275.6 264.4 280.5 264.4 286 C 264.4 306 240 320 214 372 L 190 372 L 190 140 Z" opacity=".5" fill="#4f9637"/>
+          <path d="M 232 371 C 230.8 366.5 230.1 361.7 230.1 356.8 C 230.1 331 253 295.6 263.4 295.6 C 266.3 295.6 268.6 299.2 268.6 303.6 C 268.6 308.4 266.4 313.28 263 316 C 248 328 235 345 232 371 Z" fill="#8bc75f"/>
+          <path d="M 263 227 C 264.66 183.34 294.18 145.17 333.86 145.17 C 361.13 145.17 389.57 159.44 405 193 C 381.71 169.47 358.59 162.61 335.66 162.61 C 303.03 162.61 277.77 197.92 263 227 Z" fill="#afd86f"/>
+          <path d="M 408 201 C 423 222 428 246 421 270 C 425 245 419 222 408 201 Z" opacity=".55" fill="#518d37"/>
+          <ellipse cx="344" cy="352" rx="43" ry="27" opacity=".8" fill="url(#cheek-light)"/>
+        </g>
+        <path d="M 208 352 C 229.34 438.43 335.02 503.53 500 503.53 C 664.98 503.53 770.66 438.43 792 352 L 820 352 L 820 560 L 180 560 L 180 352 Z" fill="url(#jaw-shade)"/>
+        <path d="M 335 390 C 332.63 389.36 328.92 388.77 324.88 388.77 C 308.66 388.77 279.41 399.76 279.41 425.19 C 279.41 485.38 417.54 514 500 514 C 582.46 514 720.59 485.38 720.59 425.19 C 720.59 399.76 691.34 388.77 675.12 388.77 C 671.08 388.77 667.37 389.36 665 390 C 644.02 405.17 620.77 413.69 593.56 413.69 C 558.41 413.69 544.66 401.75 500 401.75 C 455.34 401.75 441.59 413.69 406.44 413.69 C 379.23 413.69 355.98 405.17 335 390 Z" fill="url(#muzzle)"/>
+        <path d="M 337 388.9 C 357 403 380 411.7 406.44 411.7 C 441.59 411.7 455.34 399.75 500 399.75 C 544.66 399.75 558.41 411.7 593.56 411.7 C 620 411.7 643 403 663 388.9 L 665 391 C 645 406.5 621 420.4 592 420.4 C 556 420.4 544 408.4 500 408.4 C 456 408.4 444 420.4 408 420.4 C 379 420.4 355 406.5 335 391 Z" opacity=".6" fill="#72a749"/>
+        <path d="M 452 443.5 C 481 450 519 450 548 443.5 C 524 457 476 457 452 443.5 Z" fill="url(#lip-shadow)"/>
+      </g>
+      <g id="eyes">
+        <g id="left-eye">
+          <path d="M 334.85 164.98 C 368.83 164.98 392.22 198.58 392.22 239.3 C 392.22 262 380.5 284.45 350 284.45 C 340 284.45 330 284.45 320 284.45 C 309 284.45 304.5 288.38 296.92 288.38 C 289.69 288.38 281.73 264.13 281.73 229.61 C 281.73 193.7 302.75 164.98 334.85 164.98 Z" fill="url(#eye-sclera)" stroke="none"/>
+          <g stroke="none" clip-path="url(#left-eye-aperture)">
+            <ellipse cx="337" cy="240.2" rx="37" ry="54.2" fill="url(#eye-rim)"/>
+            <ellipse cx="337" cy="236" rx="33" ry="50" fill="url(#pupil)"/>
+            <path d="M 327.3 188.5 C 320.8 197.6 317 213.8 317 226.2 C 317 247.9 321.3 265.5 331.9 278.4 C 315.8 267.7 305.3 247.2 305.3 224.8 C 305.3 213.5 317.6 190.9 327.3 188.5 Z" opacity=".25" fill="#092440"/>
+            <path d="M 372.45 249.5 C 369.6 273.5 356 291.6 342 291.6 C 335.5 291.6 330 288.5 325.4 284 C 330.5 286.8 336 288 342 288 C 358.5 288 368.6 259 372.45 249.5 Z" fill="#ffe092"/>
+            <ellipse cx="339" cy="205.2" rx="10.3" ry="13" transform="rotate(-13 339 205.2)" fill="#fff"/>
+            <ellipse cx="359" cy="242.7" rx="5.2" ry="5.7" transform="rotate(-24.75 359 242.7)" fill="#fff"/>
+          </g>
+          <path d="M 334.85 164.98 C 368.83 164.98 392.22 198.58 392.22 239.3 C 392.22 262 380.5 284.45 350 284.45 C 340 284.45 330 284.45 320 284.45 C 309 284.45 304.5 288.38 296.92 288.38 C 289.69 288.38 281.73 264.13 281.73 229.61 C 281.73 193.7 302.75 164.98 334.85 164.98 Z" fill="none" stroke="#03142c" stroke-width="4.75"/>
+        </g>
+        <g id="right-eye">
+          <path d="M 665.15 164.98 C 631.17 164.98 607.78 198.58 607.78 239.3 C 607.78 262 619.5 284.45 650 284.45 C 660 284.45 670 284.45 680 284.45 C 691 284.45 695.5 288.38 703.08 288.38 C 710.31 288.38 718.27 264.13 718.27 229.61 C 718.27 193.7 697.25 164.98 665.15 164.98 Z" fill="url(#eye-sclera)" stroke="none"/>
+          <g stroke="none" clip-path="url(#right-eye-aperture)">
+            <ellipse cx="337" cy="240.2" rx="37" ry="54.2" fill="url(#eye-rim)" transform="matrix(-1 0 0 1 1000 0)"/>
+            <ellipse cx="337" cy="236" rx="33" ry="50" fill="url(#pupil)" transform="matrix(-1 0 0 1 1000 0)"/>
+            <path d="M 672.7 188.5 C 679.2 197.6 683 213.8 683 226.2 C 683 247.9 678.7 265.5 668.1 278.4 C 684.2 267.7 694.7 247.2 694.7 224.8 C 694.7 213.5 682.4 190.9 672.7 188.5 Z" opacity=".25" fill="#092440"/>
+            <path d="M 627.55 249.5 C 630.4 273.5 644 291.6 658 291.6 C 664.5 291.6 670 288.5 674.6 284 C 669.5 286.8 664 288 658 288 C 641.5 288 631.4 259 627.55 249.5 Z" fill="#ffe092"/>
+            <ellipse cx="661" cy="205.2" rx="10.3" ry="13" transform="rotate(13 661 205.2)" fill="#fff"/>
+            <ellipse cx="641" cy="242.7" rx="5.2" ry="5.7" transform="rotate(24.75 641 242.7)" fill="#fff"/>
+          </g>
+          <path d="M 665.15 164.98 C 631.17 164.98 607.78 198.58 607.78 239.3 C 607.78 262 619.5 284.45 650 284.45 C 660 284.45 670 284.45 680 284.45 C 691 284.45 695.5 288.38 703.08 288.38 C 710.31 288.38 718.27 264.13 718.27 229.61 C 718.27 193.7 697.25 164.98 665.15 164.98 Z" fill="none" stroke="#03142c" stroke-width="4.75"/>
+        </g>
+      </g>
+      <g id="expression" fill="none">
+        <g id="nose" fill="url(#nose-dimple)" stroke="none">
+          <ellipse cx="456.5" cy="316" rx="8.55" ry="6.75"/>
+          <ellipse cx="543.5" cy="316" rx="8.55" ry="6.75"/>
+        </g>
+        <path id="profile-smile" d="M 335 390 C 355.98 405.17 379.23 413.69 406.44 413.69 C 441.59 413.69 455.34 401.75 500 401.75 C 544.66 401.75 558.41 413.69 593.56 413.69 C 620.77 413.69 644.02 405.17 665 390" fill="none" stroke="#03142c" stroke-linecap="round" stroke-width="8"/>
+      </g>
+      <path d="M 500 182.75 C 480.97 182.75 454.2 184.56 422 194 C 406.47 154.04 378.46 124.08 332.4 124.08 C 288.58 124.08 243.72 160.24 243.72 245.28 C 243.72 259.64 245.11 271.56 247 282 C 228.45 307.34 213.57 346.72 213.57 373.42 C 213.57 462.04 360.64 526.5 500 526.5 C 639.36 526.5 786.43 462.04 786.43 373.42 C 786.43 346.72 771.55 307.34 753 282 C 754.89 271.56 756.28 259.64 756.28 245.28 C 756.28 160.24 711.42 124.08 667.6 124.08 C 621.54 124.08 593.53 154.04 578 194 C 545.8 184.56 519.03 182.75 500 182.75 Z" fill="none" stroke="#03142c"/>
+    </g>
+    <g id="forehead-plate" clip-path="url(#head-clip)">
+      <path d="M 436 252 C 460 262 540 262 566 252" transform="translate(0 8)" fill="none" stroke="#2f5f25" stroke-opacity=".35" stroke-width="18"/>
+      <use fill="url(#metal)" stroke="none" href="#forehead-shape"/>
+      <g fill="none" clip-path="url(#cap-clip)">
+        <use stroke="#0b1320" stroke-opacity=".45" stroke-width="19" href="#forehead-shape"/>
+        <use stroke="url(#bev)" stroke-width="14" href="#forehead-shape"/>
+        <use stroke="url(#rim)" stroke-width="12" href="#forehead-shape"/>
+      </g>
+      <use fill="none" stroke-width="4.75" href="#forehead-shape"/>
+      <rect x="466" y="206" width="68" height="20" rx="10" fill="#141b26" stroke-width="4"/>
+      <rect x="473" y="211.5" width="54" height="9" rx="4.5" fill="url(#cyan-line)" stroke="none"/>
+      <rect x="480" y="214" width="40" height="3.2" rx="1.6" fill="#f2ffff" stroke="none"/>
+      <circle cx="450" cy="238" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+      <circle cx="448.5" cy="236.4" r="1.5" fill="#fff" stroke="none"/>
+      <circle cx="550" cy="238" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+      <circle cx="548.5" cy="236.4" r="1.5" fill="#fff" stroke="none"/>
+    </g>
+    <g id="antenna">
+      <path d="M 500 182 L 500 126" fill="none" stroke-width="18"/>
+      <path d="M 500 182 L 500 126" fill="none" stroke="#c9d2dc" stroke-width="8"/>
+      <rect x="480" y="176" width="40" height="22" rx="10" fill="url(#metal)" stroke-width="4.75"/>
+      <path d="M 488 183 L 506 183" fill="none" stroke="#fff" stroke-width="3.5"/>
+      <circle cx="500" cy="106" r="24" fill="url(#light)" stroke-width="6"/>
+      <ellipse cx="492.8" cy="98.32" rx="6.72" ry="8.16" fill="#fff" stroke="none"/>
+    </g>
+    <g id="ear-left">
+      <use fill="url(#metal)" stroke="none" href="#ear-left-disc"/>
+      <g fill="none" clip-path="url(#ear-left-clip)">
+        <use stroke="#0b1320" stroke-opacity=".45" stroke-width="19" href="#ear-left-disc"/>
+        <use stroke="url(#bev)" stroke-width="14" href="#ear-left-disc"/>
+      </g>
+      <use fill="none" stroke-width="6" href="#ear-left-disc"/>
+      <circle cx="216" cy="352" r="34" fill="url(#gun)" stroke-width="4.75"/>
+      <circle cx="216" cy="352" r="25" fill="url(#light)" stroke="none"/>
+      <ellipse cx="208" cy="343" rx="8" ry="6" fill="#fff" stroke="none"/>
+      <circle cx="216" cy="306" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+      <circle cx="214.5" cy="304.4" r="1.5" fill="#fff" stroke="none"/>
+      <circle cx="216" cy="398" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+      <circle cx="214.5" cy="396.4" r="1.5" fill="#fff" stroke="none"/>
+    </g>
+    <g id="ear-right">
+      <use fill="url(#metal)" stroke="none" href="#ear-right-disc"/>
+      <g fill="none" clip-path="url(#ear-right-clip)">
+        <use stroke="#0b1320" stroke-opacity=".45" stroke-width="19" href="#ear-right-disc"/>
+        <use stroke="url(#bev)" stroke-width="14" href="#ear-right-disc"/>
+        <use stroke="url(#rim)" stroke-width="12" href="#ear-right-disc"/>
+      </g>
+      <use fill="none" stroke-width="6" href="#ear-right-disc"/>
+      <circle cx="794" cy="352" r="34" fill="url(#gun)" stroke-width="4.75"/>
+      <circle cx="794" cy="352" r="25" fill="url(#light)" stroke="none"/>
+      <ellipse cx="786" cy="343" rx="8" ry="6" fill="#fff" stroke="none"/>
+      <circle cx="794" cy="306" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+      <circle cx="792.5" cy="304.4" r="1.5" fill="#fff" stroke="none"/>
+      <circle cx="794" cy="398" r="5" fill="url(#rivet)" stroke-width="2.6"/>
+      <circle cx="792.5" cy="396.4" r="1.5" fill="#fff" stroke="none"/>
+    </g>
+    <g id="boom-mic">
+      <path d="M 252 396 C 258 426 270 440 298 438" fill="none" stroke-width="18"/>
+      <path d="M 252 396 C 258 426 270 440 298 438" fill="none" stroke="#c9d2dc" stroke-width="8"/>
+      <circle cx="252" cy="396" r="15" fill="url(#metal)" stroke-width="4.75"/>
+      <circle cx="252" cy="396" r="5" fill="#3d495b" stroke="none"/>
+      <rect x="288" y="419" width="60" height="36" rx="18" fill="url(#metal)" stroke-width="4.75"/>
+      <circle cx="326" cy="437" r="10" fill="url(#light)" stroke-width="3.5"/>
+      <path d="M 298 428 C 302 425 306 424 310 424" fill="none" stroke="#fff" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>
